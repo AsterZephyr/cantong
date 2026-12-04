@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" width="1120" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">参同（Cantong）三重交叉验证架构图</title>
+  <desc id="desc">展示输入闸门、三份物理隔离的 JSON 切片、三路背靠背独立盲断与按需知识库、三家参同合议（共振升级地图与硬冲突池），以及样本外打脸、未来可证伪对账与退场个人 OS 规则卡。</desc>
+  <defs>
+    <style>
+      .sans { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", monospace; }
+    </style>
+    <marker id="arrow-stone" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#78716C"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1C1917"/>
+    </marker>
+    <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1C1917" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="1118" height="758" rx="18" fill="#FAF8F4" stroke="#E2DCD0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="48" y="28" width="42" height="42" rx="10" fill="#1C1917"/>
+  <text x="69" y="54" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#FAF8F4">参同</text>
+  <text x="104" y="47" class="sans" font-size="20" font-weight="700" fill="#1C1917">参同 · 三重交叉验证架构</text>
+  <text x="104" y="67" class="sans" font-size="12.5" fill="#57534E">以 A -&gt; A + B 反惯性升级为命题，符号独立、功能对齐，背靠背盲测防过拟合</text>
+
+  <!-- Layer Legend -->
+  <g>
+    <rect x="742" y="36" width="98" height="26" rx="13" fill="#F1ECE1" stroke="#DDD6C7" stroke-width="1"/>
+    <circle cx="758" cy="49" r="3.5" fill="#D97706"/>
+    <text x="768" y="53" class="sans" font-size="11" font-weight="600" fill="#44403C">L1 算力底座</text>
+
+    <rect x="852" y="36" width="104" height="26" rx="13" fill="#F1ECE1" stroke="#DDD6C7" stroke-width="1"/>
+    <circle cx="868" cy="49" r="3.5" fill="#2563EB"/>
+    <text x="878" y="53" class="sans" font-size="11" font-weight="600" fill="#44403C">L2 隔离盲测</text>
+
+    <rect x="968" y="36" width="104" height="26" rx="13" fill="#F1ECE1" stroke="#DDD6C7" stroke-width="1"/>
+    <circle cx="984" cy="49" r="3.5" fill="#059669"/>
+    <text x="994" y="53" class="sans" font-size="11" font-weight="600" fill="#44403C">L3 现实对账</text>
+  </g>
+
+  <line x1="48" y1="84" x2="1072" y2="84" stroke="#E7E2D7" stroke-width="1"/>
+
+  <!-- Row 1: Input Gate -->
+  <rect x="48" y="100" width="1024" height="66" rx="12" fill="#F2EDE3" stroke="#D8D0C0" stroke-width="1.2"/>
+  <rect x="64" y="119" width="84" height="28" rx="6" fill="#1C1917"/>
+  <text x="106" y="137" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FAF8F4">输入闸门</text>
+
+  <rect x="172" y="113" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1"/>
+  <text x="310" y="137" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#292524">置信度分诊 · Tier A / B / C 自动降级</text>
+
+  <rect x="472" y="113" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1"/>
+  <text x="610" y="137" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#292524">1986-1991 中国大陆夏令时核查</text>
+
+  <rect x="772" y="113" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1"/>
+  <text x="910" y="137" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#292524">真太阳时偏移与跨时辰告警</text>
+
+  <!-- Split connectors: Row 1 -> Row 2 -->
+  <path d="M 560 166 L 560 186" fill="none" stroke="#78716C" stroke-width="1.6"/>
+  <path d="M 200 186 L 920 186" fill="none" stroke="#78716C" stroke-width="1.6"/>
+  <path d="M 200 186 L 200 212" fill="none" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <path d="M 560 186 L 560 212" fill="none" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <path d="M 920 186 L 920 212" fill="none" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <rect x="466" y="175" width="188" height="22" rx="11" fill="#FAF8F4" stroke="#D8D0C0" stroke-width="1"/>
+  <text x="560" y="190" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#44403C">cantong chart --split</text>
+
+  <!-- Vertical Physical Isolation Walls -->
+  <line x1="380" y1="216" x2="380" y2="428" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.65"/>
+  <rect x="348" y="308" width="64" height="22" rx="11" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="380" y="323" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">互不可见</text>
+
+  <line x1="740" y1="216" x2="740" y2="428" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.65"/>
+  <rect x="708" y="308" width="64" height="22" rx="11" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="740" y="323" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#B91C1C">互不可见</text>
+
+  <!-- Row 2: Three Isolated Deterministic Slices -->
+  <!-- BaZi Slice -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="216" width="304" height="84" rx="11" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.3"/>
+    <path d="M 48 227 Q 48 216 59 216 L 341 216 Q 352 216 352 227 L 352 222 L 48 222 Z" fill="#D97706"/>
+  </g>
+  <text x="200" y="244" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#92400E">slices/bazi.json</text>
+  <text x="200" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#78350F">tyme4ts (MIT) · 秒级天文节气</text>
+  <text x="200" y="284" text-anchor="middle" class="sans" font-size="11" fill="#57534E">四柱 · 藏干 · 暗合 · 空亡 · 刑冲合害穿</text>
+
+  <!-- Astro Slice -->
+  <g filter="url(#card-shadow)">
+    <rect x="408" y="216" width="304" height="84" rx="11" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.3"/>
+    <path d="M 408 227 Q 408 216 419 216 L 701 216 Q 712 216 712 227 L 712 222 L 408 222 Z" fill="#2563EB"/>
+  </g>
+  <text x="560" y="244" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#1E40AF">slices/astro.json</text>
+  <text x="560" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#1E3A8A">astronomy-engine (MIT) · 双宫制</text>
+  <text x="560" y="284" text-anchor="middle" class="sans" font-size="11" fill="#57534E">昼夜盘 · 互容 · 空相 · 双口径格局</text>
+
+  <!-- Ziwei Slice -->
+  <g filter="url(#card-shadow)">
+    <rect x="768" y="216" width="304" height="84" rx="11" fill="#ECFDF5" stroke="#10B981" stroke-width="1.3"/>
+    <path d="M 768 227 Q 768 216 779 216 L 1061 216 Q 1072 216 1072 227 L 1072 222 L 768 222 Z" fill="#059669"/>
+  </g>
+  <text x="920" y="244" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#065F46">slices/ziwei.json</text>
+  <text x="920" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#064E3B">iztro (MIT) · 安全 timeIndex</text>
+  <text x="920" y="284" text-anchor="middle" class="sans" font-size="11" fill="#57534E">十二宫 · 主干与外围六吉四化审计</text>
+
+  <!-- Row 2 -> Row 3 straight arrows -->
+  <line x1="200" y1="300" x2="200" y2="334" stroke="#D97706" stroke-width="1.6" marker-end="url(#arrow-amber)"/>
+  <line x1="560" y1="300" x2="560" y2="334" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrow-blue)"/>
+  <line x1="920" y1="300" x2="920" y2="334" stroke="#059669" stroke-width="1.6" marker-end="url(#arrow-green)"/>
+
+  <!-- Row 3: Back-to-Back Isolated Blind Passes (First Cross-Validation: Intra-Chart) -->
+  <!-- Pass 1A -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="338" width="304" height="90" rx="11" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
+  </g>
+  <text x="200" y="365" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1C1917">Pass 1A · 纯八字盲断</text>
+  <text x="200" y="385" text-anchor="middle" class="sans" font-size="11" fill="#57534E">第一重盘内验真 · 零日记 · 零职业背景</text>
+  <rect x="98" y="395" width="204" height="22" rx="6" fill="#FEF3C7"/>
+  <text x="200" y="410" text-anchor="middle" class="sans" font-size="10.8" font-weight="600" fill="#92400E">仅查 knowledge/bazi/</text>
+
+  <!-- Pass 1B -->
+  <g filter="url(#card-shadow)">
+    <rect x="408" y="338" width="304" height="90" rx="11" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
+  </g>
+  <text x="560" y="365" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1C1917">Pass 1B · 西洋星盘盲断</text>
+  <text x="560" y="385" text-anchor="middle" class="sans" font-size="11" fill="#57534E">第一重盘内验真 · 零日记 · 零职业背景</text>
+  <rect x="454" y="395" width="212" height="22" rx="6" fill="#DBEAFE"/>
+  <text x="560" y="410" text-anchor="middle" class="sans" font-size="10.8" font-weight="600" fill="#1E40AF">仅查 knowledge/astro/</text>
+
+  <!-- Pass 1C -->
+  <g filter="url(#card-shadow)">
+    <rect x="768" y="338" width="304" height="90" rx="11" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+  </g>
+  <text x="920" y="365" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1C1917">Pass 1C · 紫微斗数盲断</text>
+  <text x="920" y="385" text-anchor="middle" class="sans" font-size="11" fill="#57534E">第一重盘内验真 · 零日记 · 零职业背景</text>
+  <rect x="814" y="395" width="212" height="22" rx="6" fill="#D1FAE5"/>
+  <text x="920" y="410" text-anchor="middle" class="sans" font-size="10.8" font-weight="600" fill="#065F46">仅查 knowledge/ziwei/</text>
+
+  <!-- Distinct Ports: Row 3 -> Row 4 -->
+  <line x1="200" y1="428" x2="200" y2="466" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <rect x="130" y="437" width="140" height="19" rx="5" fill="#FAF8F4"/>
+  <text x="200" y="450" text-anchor="middle" class="mono" font-size="10" fill="#57534E">02-blind-bazi.md</text>
+
+  <line x1="560" y1="428" x2="560" y2="466" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <rect x="486" y="437" width="148" height="19" rx="5" fill="#FAF8F4"/>
+  <text x="560" y="450" text-anchor="middle" class="mono" font-size="10" fill="#57534E">02-blind-astro.md</text>
+
+  <line x1="920" y1="428" x2="920" y2="466" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <rect x="846" y="437" width="148" height="19" rx="5" fill="#FAF8F4"/>
+  <text x="920" y="450" text-anchor="middle" class="mono" font-size="10" fill="#57534E">02-blind-ziwei.md</text>
+
+  <!-- Row 4: Pass 2 Cantong Synthesis (Second Cross-Validation) -->
+  <rect x="48" y="470" width="1024" height="126" rx="14" fill="#F2EDE3" stroke="#C9C0AE" stroke-width="1.3"/>
+  <rect x="68" y="484" width="110" height="24" rx="12" fill="#1C1917"/>
+  <text x="123" y="500" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FAF8F4">第二重 · 跨体系</text>
+  <text x="190" y="501" class="sans" font-size="14.5" font-weight="700" fill="#1C1917">Pass 2 · 三家参同合议</text>
+  <text x="1052" y="500" text-anchor="end" class="sans" font-size="11.5" fill="#57534E">封存原稿，严禁回改 · 合并 01-chart.json 冲突项</text>
+
+  <!-- Consensus Card -->
+  <g filter="url(#card-shadow)">
+    <rect x="68" y="518" width="474" height="64" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.3"/>
+  </g>
+  <text x="305" y="544" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#065F46">A -&gt; A + B 共振升级地图</text>
+  <text x="305" y="566" text-anchor="middle" class="sans" font-size="11.5" fill="#064E3B">保留默认系统 A 底牌，接入稀缺制衡补丁 B（3 到 5 条主轴）</text>
+
+  <!-- Conflict Card -->
+  <g filter="url(#card-shadow)">
+    <rect x="578" y="518" width="474" height="64" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.3"/>
+  </g>
+  <text x="815" y="544" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#991B1B">公开硬冲突池（禁止圆话）</text>
+  <text x="815" y="566" text-anchor="middle" class="sans" font-size="11.5" fill="#7F1D1D">月柱历法 · 命宫公式 · 换挡错位 · 敏感度 · 流年 180 度唱反调</text>
+
+  <!-- Connectors: Row 4 -> Row 5 -->
+  <path d="M 305 596 L 305 616 L 200 616 L 200 634" fill="none" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+  <path d="M 815 596 L 815 616 L 560 616 L 560 634" fill="none" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+
+  <!-- Row 5: Third Cross-Validation (Out-of-Sample & Exit to OS) -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="638" width="304" height="76" rx="11" fill="#FFFFFF" stroke="#A8A29E" stroke-width="1.3"/>
+  </g>
+  <text x="200" y="665" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1C1917">样本外打脸复盘</text>
+  <text x="200" y="685" text-anchor="middle" class="sans" font-size="11" fill="#57534E">引入未曝光真实记录 · 强制列出打脸修正项</text>
+  <text x="200" y="702" text-anchor="middle" class="mono" font-size="10" fill="#78716C">04-reality-audit.md</text>
+
+  <line x1="352" y1="676" x2="404" y2="676" stroke="#78716C" stroke-width="1.6" marker-end="url(#arrow-stone)"/>
+
+  <g filter="url(#card-shadow)">
+    <rect x="408" y="638" width="304" height="76" rx="11" fill="#FFFFFF" stroke="#A8A29E" stroke-width="1.3"/>
+  </g>
+  <text x="560" y="665" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1C1917">未来可证伪对账表</text>
+  <text x="560" y="685" text-anchor="middle" class="sans" font-size="11" fill="#57534E">事前写死命中与打脸标准 · 到期回填实况</text>
+  <text x="560" y="702" text-anchor="middle" class="mono" font-size="10" fill="#78716C">falsifiable-ledger.md</text>
+
+  <line x1="712" y1="676" x2="764" y2="676" stroke="#1C1917" stroke-width="1.8" marker-end="url(#arrow-dark)"/>
+
+  <g filter="url(#card-shadow)">
+    <rect x="768" y="638" width="304" height="76" rx="11" fill="#1C1917"/>
+  </g>
+  <text x="920" y="665" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FAF8F4">退场落地 · 个人 OS 规则卡</text>
+  <text x="920" y="685" text-anchor="middle" class="sans" font-size="11" fill="#D6D3D1">剥离全部玄学词汇 · 财 / 人 / 事现实纪律</text>
+  <text x="920" y="702" text-anchor="middle" class="mono" font-size="10" fill="#A8A29E">05-personal-os-exit.md</text>
+
+  <!-- Footer -->
+  <text x="48" y="741" class="sans" font-size="11" fill="#78716C">第三重交叉验证：盘外现实对账与退场机制（所有个人数据默认写入 .gitignore 屏蔽的 workspace/）</text>
+  <text x="1072" y="741" text-anchor="end" class="mono" font-size="11" fill="#78716C">cantong · MIT License</text>
+</svg>
