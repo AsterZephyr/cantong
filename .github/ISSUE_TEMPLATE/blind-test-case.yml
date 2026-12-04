@@ -1,0 +1,38 @@
+name: 脱敏盲测与打脸复盘分享
+description: 提交一份去除了真实生日和私人信息的盲测打脸复盘，一起拆解 AI 过拟合和三体系验真规律
+title: "[盲测复盘] "
+labels: ["blind-test", "case-study"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享！请务必确保内容已脱敏（不要包含真实姓名、完整出生年月日时、具体公司或私人敏感细节）。
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: 出生时间置信度等级
+      options:
+        - Tier A（明确到 ±15 分钟内）
+        - Tier B（仅知两小时时辰，星盘无宫位降级）
+        - Tier C（未知时辰）
+    validations:
+      required: true
+  - type: textarea
+    id: synthesis
+    attributes:
+      label: 三方共振的 A -> A+B 主轴（脱敏结构摘要）
+      placeholder: 简要写清三家各自推出的旧惯性 A 与补丁 B，不需要暴露出生时间。
+    validations:
+      required: true
+  - type: textarea
+    id: misses
+    attributes:
+      label: 最有价值的「打脸修正项」（必填）
+      placeholder: 盲断原话怎么说？样本外真实经历发生了什么？你认为错因是符号过拟合、漏看深层结构还是上下文泄露？
+    validations:
+      required: true
+  - type: textarea
+    id: takeaway
+    attributes:
+      label: 最终沉淀的现实 OS 规则
+      placeholder: 剥离所有玄学词汇后，留下来的一条最管用的现实纪律是什么？

@@ -1,0 +1,25 @@
+name: 体系规则与口径探讨
+description: 讨论方法论边界、容许度标准、排盘算法精度或 Agent Skill 引导改进
+title: "[体系探讨] "
+labels: ["methodology"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及模块
+      options:
+        - 核心命题（A -> A+B 反惯性模型）
+        - 盘内探针（八字 / 星盘 / 紫微高阶口径）
+        - 三家参同与硬冲突协议
+        - 反过拟合盲测与反巴纳姆红线
+        - 新手 6 步通关引导与 Skill / Prompt
+        - TS CLI 排盘精度与测试
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 具体问题或改进建议
+      placeholder: 请尽量给出可复现的公开时间点、规则出处或具体场景。
+    validations:
+      required: true

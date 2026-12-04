@@ -1,0 +1,51 @@
+{
+  "name": "cantong",
+  "version": "0.1.0",
+  "description": "参同 (Cantong): 八字 × 西洋星盘 × 紫微斗数三重交叉验证、反惯性升级 (A -> A+B) 与防 AI 过拟合自省框架",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "bazi",
+    "astrology",
+    "ziwei",
+    "cross-validation",
+    "anti-overfitting",
+    "agent-skill",
+    "self-reflection",
+    "cantong"
+  ],
+  "bin": {
+    "cantong": "./dist/src/cli.js"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist",
+    "framework",
+    "skills",
+    "prompts",
+    "examples",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "privacy-check": "bash scripts/privacy-check.sh"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "iztro": "^2.5.0",
+    "tyme4ts": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

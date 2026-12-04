@@ -1,0 +1,23 @@
+# Personal audit workspace (NEVER commit personal birth data or diaries)
+workspace/
+my-audit/
+*.private.*
+*.local.*
+
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*

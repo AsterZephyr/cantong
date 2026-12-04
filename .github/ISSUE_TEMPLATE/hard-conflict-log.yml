@@ -1,0 +1,44 @@
+name: 硬冲突 A/B 证伪打卡
+description: 记录三体系 180° 唱反调的年份或结构冲突，事前锁定命中/打脸标准，到期回填实况
+title: "[硬冲突打卡] "
+labels: ["hard-conflict", "falsifiable"]
+body:
+  - type: dropdown
+    id: conflict-type
+    attributes:
+      label: 冲突类型
+      options:
+        - 流年 / 阶段 180° 唱反调
+        - 历法边界冲突（节气月 vs 农历月）
+        - 出生时间敏感度不对等（±30 分钟换上升点）
+        - 大运 / 大限 / 小限换挡错位
+        - 同名术语公式分歧（如命宫）
+    validations:
+      required: true
+  - type: textarea
+    id: sides
+    attributes:
+      label: 三体系各自的原始判断（未修改盲断原稿）
+      placeholder: |
+        - 纯八字：
+        - 西洋星盘：
+        - 紫微斗数：
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: 事前锁定的检验窗口与判定标准
+      placeholder: |
+        检验窗口（公历年月）：
+        偏向八字标准：
+        偏向星盘标准：
+        偏向紫微标准：
+        三者都不对标准：
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 到期客观实况回填（事前可留空）
+      placeholder: 到期后先填真实发生了什么，再评估哪一套说中或全部落空。

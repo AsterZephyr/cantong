@@ -1,0 +1,4971 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-03T18:14:44.608Z",
+  "inputSummary": {
+    "date": "1955-02-24",
+    "time": "19:15",
+    "tz": "-08:00",
+    "city": "San Francisco",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "gender": "male",
+    "confidence": "A",
+    "years": [
+      1976,
+      2011
+    ]
+  },
+  "inputGate": {
+    "confidence": "A",
+    "requestedConfidence": "A",
+    "modules": {
+      "bazi": "full",
+      "astro": "full",
+      "ziwei": "full"
+    },
+    "timeProvided": true,
+    "chinaDstWarning": {
+      "detected": false,
+      "detail": null,
+      "window": null
+    },
+    "trueSolarTime": {
+      "civilTime": "19:15",
+      "trueSolarTime": "18:52",
+      "offsetMinutes": -23.32,
+      "longitudeCorrectionMinutes": -9.68,
+      "equationOfTimeMinutes": -13.64,
+      "standardMeridian": -120,
+      "crossesShichenBoundary": true,
+      "civilShichenIndex": 10,
+      "trueSolarShichenIndex": 9
+    },
+    "warnings": [
+      "True solar time 18:52 crosses a 时辰 boundary relative to civil time 19:15 (offset -23.32 min); verify the hour pillar."
+    ]
+  },
+  "bazi": {
+    "schemaVersion": "1.0.0",
+    "generatedAt": "2026-12-03T18:14:44.448Z",
+    "system": "bazi",
+    "inputSummary": {
+      "date": "1955-02-24",
+      "time": "19:15",
+      "tz": "-08:00",
+      "city": "San Francisco",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "gender": "male",
+      "confidence": "A",
+      "years": [
+        1976,
+        2011
+      ]
+    },
+    "inputGate": {
+      "confidence": "A",
+      "requestedConfidence": "A",
+      "modules": {
+        "bazi": "full",
+        "astro": "full",
+        "ziwei": "full"
+      },
+      "timeProvided": true,
+      "chinaDstWarning": {
+        "detected": false,
+        "detail": null,
+        "window": null
+      },
+      "trueSolarTime": {
+        "civilTime": "19:15",
+        "trueSolarTime": "18:52",
+        "offsetMinutes": -23.32,
+        "longitudeCorrectionMinutes": -9.68,
+        "equationOfTimeMinutes": -13.64,
+        "standardMeridian": -120,
+        "crossesShichenBoundary": true,
+        "civilShichenIndex": 10,
+        "trueSolarShichenIndex": 9
+      },
+      "warnings": [
+        "True solar time 18:52 crosses a 时辰 boundary relative to civil time 19:15 (offset -23.32 min); verify the hour pillar."
+      ]
+    },
+    "pillars": {
+      "year": {
+        "others": "乙未",
+        "ganZhi": "乙未",
+        "stem": "乙",
+        "branch": "未",
+        "naYin": "沙中金",
+        "hiddenStems": [
+          {
+            "stem": "己",
+            "type": "main",
+            "tenGod": "伤官"
+          },
+          {
+            "stem": "丁",
+            "type": "middle",
+            "tenGod": "劫财"
+          },
+          {
+            "stem": "乙",
+            "type": "residual",
+            "tenGod": "正印"
+          }
+        ],
+        "tenGod": "正印",
+        "twelveStage": "养",
+        "voidBranches": [
+          "辰",
+          "巳"
+        ],
+        "isDayMaster": false
+      },
+      "month": {
+        "others": "戊寅",
+        "ganZhi": "戊寅",
+        "stem": "戊",
+        "branch": "寅",
+        "naYin": "城头土",
+        "hiddenStems": [
+          {
+            "stem": "甲",
+            "type": "main",
+            "tenGod": "偏印"
+          },
+          {
+            "stem": "丙",
+            "type": "middle",
+            "tenGod": "比肩"
+          },
+          {
+            "stem": "戊",
+            "type": "residual",
+            "tenGod": "食神"
+          }
+        ],
+        "tenGod": "食神",
+        "twelveStage": "长生",
+        "voidBranches": [
+          "申",
+          "酉"
+        ],
+        "isDayMaster": false
+      },
+      "day": {
+        "others": "丙辰",
+        "ganZhi": "丙辰",
+        "stem": "丙",
+        "branch": "辰",
+        "naYin": "沙中土",
+        "hiddenStems": [
+          {
+            "stem": "戊",
+            "type": "main",
+            "tenGod": "食神"
+          },
+          {
+            "stem": "乙",
+            "type": "middle",
+            "tenGod": "正印"
+          },
+          {
+            "stem": "癸",
+            "type": "residual",
+            "tenGod": "正官"
+          }
+        ],
+        "tenGod": "比肩",
+        "twelveStage": "冠带",
+        "voidBranches": [
+          "子",
+          "丑"
+        ],
+        "isDayMaster": true
+      },
+      "hour": {
+        "others": "戊戌",
+        "ganZhi": "戊戌",
+        "stem": "戊",
+        "branch": "戌",
+        "naYin": "平地木",
+        "hiddenStems": [
+          {
+            "stem": "戊",
+            "type": "main",
+            "tenGod": "食神"
+          },
+          {
+            "stem": "辛",
+            "type": "middle",
+            "tenGod": "正财"
+          },
+          {
+            "stem": "丁",
+            "type": "residual",
+            "tenGod": "劫财"
+          }
+        ],
+        "tenGod": "食神",
+        "twelveStage": "墓",
+        "voidBranches": [
+          "辰",
+          "巳"
+        ],
+        "isDayMaster": false
+      }
+    },
+    "voids": {
+      "day": [
+        "子",
+        "丑"
+      ],
+      "year": [
+        "辰",
+        "巳"
+      ]
+    },
+    "elementBalance": {
+      "counts": {
+        "wood": 2,
+        "fire": 1,
+        "earth": 5,
+        "metal": 0,
+        "water": 0
+      },
+      "coreCounts": {
+        "wood": 2,
+        "fire": 1,
+        "earth": 5,
+        "metal": 0,
+        "water": 0
+      },
+      "dayMasterElement": "fire"
+    },
+    "seasonalClimate": {
+      "monthBranch": "寅",
+      "note": "暖",
+      "detail": "Month branch 寅 maps to climate 暖."
+    },
+    "strength": {
+      "verdict": "偏弱",
+      "heuristic": true,
+      "score": -0.316,
+      "notes": [
+        "生扶权重 2.6，克泄耗权重 5.0。",
+        "仅基于四柱干支五行数量的确定性启发式参考，不替代传统格局与调候用神判断。"
+      ]
+    },
+    "interactions": {
+      "clashes": [
+        {
+          "kind": "clash",
+          "branches": [
+            "辰",
+            "戌"
+          ],
+          "pillars": [
+            "day",
+            "hour"
+          ],
+          "label": "辰戌",
+          "note": "Six-clash between natal branches."
+        }
+      ],
+      "sixCombines": [],
+      "threeCombines": [],
+      "directionalCombines": [],
+      "punishments": [
+        {
+          "kind": "punishment",
+          "branches": [
+            "未",
+            "戌"
+          ],
+          "pillars": [
+            "year",
+            "hour"
+          ],
+          "label": "恃势之刑",
+          "note": "Branches from the same punishment group are present."
+        }
+      ],
+      "harms": [],
+      "hiddenCombines": []
+    },
+    "baziMinggong": {
+      "ganZhi": "辛巳",
+      "note": "BaZi 命宫 uses the 月支/时支 formula and is not the Ziwei 命宫."
+    },
+    "solarTermProximity": {
+      "distanceHours": 237.27,
+      "nearest": {
+        "name": "惊蛰",
+        "time": "1955-03-06",
+        "distanceHours": 237.27
+      },
+      "nearBoundary": false
+    },
+    "childLimit": {
+      "forward": false,
+      "years": 6,
+      "months": 7,
+      "days": 14,
+      "hours": 18,
+      "minutes": 48,
+      "transitionDate": "1961年10月9日 14:03:00"
+    },
+    "decades": [
+      {
+        "index": 0,
+        "ganZhi": "丁丑",
+        "startYear": 1961,
+        "endYear": 1970,
+        "startAge": 7,
+        "endAge": 16,
+        "tenGods": {
+          "stem": "劫财",
+          "hidden": [
+            "伤官",
+            "正官",
+            "正财"
+          ]
+        }
+      },
+      {
+        "index": 1,
+        "ganZhi": "丙子",
+        "startYear": 1971,
+        "endYear": 1980,
+        "startAge": 17,
+        "endAge": 26,
+        "tenGods": {
+          "stem": "比肩",
+          "hidden": [
+            "正官"
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "ganZhi": "乙亥",
+        "startYear": 1981,
+        "endYear": 1990,
+        "startAge": 27,
+        "endAge": 36,
+        "tenGods": {
+          "stem": "正印",
+          "hidden": [
+            "七杀",
+            "偏印"
+          ]
+        }
+      },
+      {
+        "index": 3,
+        "ganZhi": "甲戌",
+        "startYear": 1991,
+        "endYear": 2000,
+        "startAge": 37,
+        "endAge": 46,
+        "tenGods": {
+          "stem": "偏印",
+          "hidden": [
+            "食神",
+            "正财",
+            "劫财"
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "ganZhi": "癸酉",
+        "startYear": 2001,
+        "endYear": 2010,
+        "startAge": 47,
+        "endAge": 56,
+        "tenGods": {
+          "stem": "正官",
+          "hidden": [
+            "正财"
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "ganZhi": "壬申",
+        "startYear": 2011,
+        "endYear": 2020,
+        "startAge": 57,
+        "endAge": 66,
+        "tenGods": {
+          "stem": "七杀",
+          "hidden": [
+            "偏财",
+            "七杀",
+            "食神"
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "ganZhi": "辛未",
+        "startYear": 2021,
+        "endYear": 2030,
+        "startAge": 67,
+        "endAge": 76,
+        "tenGods": {
+          "stem": "正财",
+          "hidden": [
+            "伤官",
+            "劫财",
+            "正印"
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "ganZhi": "庚午",
+        "startYear": 2031,
+        "endYear": 2040,
+        "startAge": 77,
+        "endAge": 86,
+        "tenGods": {
+          "stem": "偏财",
+          "hidden": [
+            "劫财",
+            "伤官"
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "ganZhi": "己巳",
+        "startYear": 2041,
+        "endYear": 2050,
+        "startAge": 87,
+        "endAge": 96,
+        "tenGods": {
+          "stem": "伤官",
+          "hidden": [
+            "比肩",
+            "偏财",
+            "食神"
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "ganZhi": "戊辰",
+        "startYear": 2051,
+        "endYear": 2060,
+        "startAge": 97,
+        "endAge": 106,
+        "tenGods": {
+          "stem": "食神",
+          "hidden": [
+            "食神",
+            "正印",
+            "正官"
+          ]
+        }
+      }
+    ],
+    "annuals": [
+      {
+        "year": 1976,
+        "ganZhi": "丙辰",
+        "tenGod": "比肩",
+        "age": 21,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "戌",
+              "辰"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌辰",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "辰",
+              "辰"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰自刑",
+            "note": "Repeated branch forms a self-punishment."
+          }
+        ]
+      },
+      {
+        "year": 1977,
+        "ganZhi": "丁巳",
+        "tenGod": "劫财",
+        "age": 22,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅巳",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1978,
+        "ganZhi": "戊午",
+        "tenGod": "食神",
+        "age": 23,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "未",
+              "午"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未午",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "threeCombine",
+            "branches": [
+              "寅",
+              "戌",
+              "午"
+            ],
+            "pillars": [
+              "month",
+              "hour",
+              "year"
+            ],
+            "label": "寅午戌三合火",
+            "note": "Full combination present across the natal pillars."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1979,
+        "ganZhi": "己未",
+        "tenGod": "伤官",
+        "age": 24,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "未"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1980,
+        "ganZhi": "庚申",
+        "tenGod": "偏财",
+        "age": 25,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅申",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1981,
+        "ganZhi": "辛酉",
+        "tenGod": "正财",
+        "age": 26,
+        "activeDaYun": "丙子",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "辰",
+              "酉"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰酉",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "戌",
+              "酉"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌酉",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1982,
+        "ganZhi": "壬戌",
+        "tenGod": "七杀",
+        "age": 27,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1983,
+        "ganZhi": "癸亥",
+        "tenGod": "正官",
+        "age": 28,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "寅",
+              "亥"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅亥",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1984,
+        "ganZhi": "甲子",
+        "tenGod": "偏印",
+        "age": 29,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "未",
+              "子"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未子",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1985,
+        "ganZhi": "乙丑",
+        "tenGod": "正印",
+        "age": 30,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "未",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未丑",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1986,
+        "ganZhi": "丙寅",
+        "tenGod": "比肩",
+        "age": 31,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "寅"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1987,
+        "ganZhi": "丁卯",
+        "tenGod": "劫财",
+        "age": 32,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "戌",
+              "卯"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌卯",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "辰",
+              "卯"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰卯",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1988,
+        "ganZhi": "戊辰",
+        "tenGod": "食神",
+        "age": 33,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "戌",
+              "辰"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌辰",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "辰",
+              "辰"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰自刑",
+            "note": "Repeated branch forms a self-punishment."
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "ganZhi": "己巳",
+        "tenGod": "伤官",
+        "age": 34,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅巳",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "ganZhi": "庚午",
+        "tenGod": "偏财",
+        "age": 35,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "未",
+              "午"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未午",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "threeCombine",
+            "branches": [
+              "寅",
+              "戌",
+              "午"
+            ],
+            "pillars": [
+              "month",
+              "hour",
+              "year"
+            ],
+            "label": "寅午戌三合火",
+            "note": "Full combination present across the natal pillars."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1991,
+        "ganZhi": "辛未",
+        "tenGod": "正财",
+        "age": 36,
+        "activeDaYun": "乙亥",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "未"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1992,
+        "ganZhi": "壬申",
+        "tenGod": "七杀",
+        "age": 37,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅申",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "ganZhi": "癸酉",
+        "tenGod": "正官",
+        "age": 38,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "辰",
+              "酉"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰酉",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "戌",
+              "酉"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌酉",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1994,
+        "ganZhi": "甲戌",
+        "tenGod": "偏印",
+        "age": 39,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1995,
+        "ganZhi": "乙亥",
+        "tenGod": "正印",
+        "age": 40,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "寅",
+              "亥"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅亥",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1996,
+        "ganZhi": "丙子",
+        "tenGod": "比肩",
+        "age": 41,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "未",
+              "子"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未子",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 1997,
+        "ganZhi": "丁丑",
+        "tenGod": "劫财",
+        "age": 42,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "未",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未丑",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "ganZhi": "戊寅",
+        "tenGod": "食神",
+        "age": 43,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "寅"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 1999,
+        "ganZhi": "己卯",
+        "tenGod": "伤官",
+        "age": 44,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "戌",
+              "卯"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌卯",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "辰",
+              "卯"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰卯",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 2000,
+        "ganZhi": "庚辰",
+        "tenGod": "偏财",
+        "age": 45,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "戌",
+              "辰"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌辰",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "辰",
+              "辰"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰自刑",
+            "note": "Repeated branch forms a self-punishment."
+          }
+        ]
+      },
+      {
+        "year": 2001,
+        "ganZhi": "辛巳",
+        "tenGod": "正财",
+        "age": 46,
+        "activeDaYun": "甲戌",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "寅",
+              "巳"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅巳",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 2002,
+        "ganZhi": "壬午",
+        "tenGod": "七杀",
+        "age": 47,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "未",
+              "午"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未午",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "threeCombine",
+            "branches": [
+              "寅",
+              "戌",
+              "午"
+            ],
+            "pillars": [
+              "month",
+              "hour",
+              "year"
+            ],
+            "label": "寅午戌三合火",
+            "note": "Full combination present across the natal pillars."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2003,
+        "ganZhi": "癸未",
+        "tenGod": "正官",
+        "age": 48,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "未"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2004,
+        "ganZhi": "甲申",
+        "tenGod": "偏印",
+        "age": 49,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅申",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "申"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "ganZhi": "乙酉",
+        "tenGod": "正印",
+        "age": 50,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "辰",
+              "酉"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰酉",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "戌",
+              "酉"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌酉",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 2006,
+        "ganZhi": "丙戌",
+        "tenGod": "比肩",
+        "age": 51,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2007,
+        "ganZhi": "丁亥",
+        "tenGod": "劫财",
+        "age": 52,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "寅",
+              "亥"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "寅亥",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "ganZhi": "戊子",
+        "tenGod": "食神",
+        "age": 53,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "未",
+              "子"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未子",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      },
+      {
+        "year": 2009,
+        "ganZhi": "己丑",
+        "tenGod": "伤官",
+        "age": 54,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "未",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "year"
+            ],
+            "label": "未丑",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌",
+              "丑"
+            ],
+            "pillars": [
+              "year",
+              "hour",
+              "year"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "ganZhi": "庚寅",
+        "tenGod": "偏财",
+        "age": 55,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "寅",
+              "寅"
+            ],
+            "pillars": [
+              "month",
+              "year"
+            ],
+            "label": "无恩之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "ganZhi": "辛卯",
+        "tenGod": "正财",
+        "age": 56,
+        "activeDaYun": "癸酉",
+        "interactionsWithNatal": [
+          {
+            "kind": "clash",
+            "branches": [
+              "辰",
+              "戌"
+            ],
+            "pillars": [
+              "day",
+              "hour"
+            ],
+            "label": "辰戌",
+            "note": "Six-clash between natal branches."
+          },
+          {
+            "kind": "sixCombine",
+            "branches": [
+              "戌",
+              "卯"
+            ],
+            "pillars": [
+              "hour",
+              "year"
+            ],
+            "label": "戌卯",
+            "note": "Six-combination between natal branches."
+          },
+          {
+            "kind": "punishment",
+            "branches": [
+              "未",
+              "戌"
+            ],
+            "pillars": [
+              "year",
+              "hour"
+            ],
+            "label": "恃势之刑",
+            "note": "Branches from the same punishment group are present."
+          },
+          {
+            "kind": "harm",
+            "branches": [
+              "辰",
+              "卯"
+            ],
+            "pillars": [
+              "day",
+              "year"
+            ],
+            "label": "辰卯",
+            "note": "Branch harm (穿)."
+          }
+        ]
+      }
+    ],
+    "engineNotes": [
+      "Pillars follow tyme4ts solar-term boundaries evaluated on the supplied civil clock.",
+      "Full four-pillar chart."
+    ]
+  },
+  "astro": {
+    "schemaVersion": "1.0.0",
+    "generatedAt": "2026-12-03T18:14:44.589Z",
+    "system": "astro",
+    "inputSummary": {
+      "date": "1955-02-24",
+      "time": "19:15",
+      "tz": "-08:00",
+      "city": "San Francisco",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "gender": "male",
+      "confidence": "A",
+      "years": [
+        1976,
+        2011
+      ]
+    },
+    "inputGate": {
+      "confidence": "A",
+      "requestedConfidence": "A",
+      "modules": {
+        "bazi": "full",
+        "astro": "full",
+        "ziwei": "full"
+      },
+      "timeProvided": true,
+      "chinaDstWarning": {
+        "detected": false,
+        "detail": null,
+        "window": null
+      },
+      "trueSolarTime": {
+        "civilTime": "19:15",
+        "trueSolarTime": "18:52",
+        "offsetMinutes": -23.32,
+        "longitudeCorrectionMinutes": -9.68,
+        "equationOfTimeMinutes": -13.64,
+        "standardMeridian": -120,
+        "crossesShichenBoundary": true,
+        "civilShichenIndex": 10,
+        "trueSolarShichenIndex": 9
+      },
+      "warnings": [
+        "True solar time 18:52 crosses a 时辰 boundary relative to civil time 19:15 (offset -23.32 min); verify the hour pillar."
+      ]
+    },
+    "housesEnabled": true,
+    "utcInstant": "1955-02-25T03:15:00.000Z",
+    "points": [
+      {
+        "body": "Sun",
+        "lon": 335.748099,
+        "sign": "Pisces",
+        "signIndex": 11,
+        "degInSign": 5.748,
+        "speed": 1.006,
+        "retrograde": false,
+        "house": 6,
+        "wholeSignHouse": 7,
+        "isMeanNode": false
+      },
+      {
+        "body": "Moon",
+        "lon": 7.747683,
+        "sign": "Aries",
+        "signIndex": 0,
+        "degInSign": 7.748,
+        "speed": 14.176,
+        "retrograde": false,
+        "house": 7,
+        "wholeSignHouse": 8,
+        "isMeanNode": false
+      },
+      {
+        "body": "Mercury",
+        "lon": 314.361272,
+        "sign": "Aquarius",
+        "signIndex": 10,
+        "degInSign": 14.361,
+        "speed": -0.033,
+        "retrograde": true,
+        "house": 5,
+        "wholeSignHouse": 6,
+        "isMeanNode": false
+      },
+      {
+        "body": "Venus",
+        "lon": 291.172417,
+        "sign": "Capricorn",
+        "signIndex": 9,
+        "degInSign": 21.172,
+        "speed": 1.137,
+        "retrograde": false,
+        "house": 4,
+        "wholeSignHouse": 5,
+        "isMeanNode": false
+      },
+      {
+        "body": "Mars",
+        "lon": 29.090391,
+        "sign": "Aries",
+        "signIndex": 0,
+        "degInSign": 29.09,
+        "speed": 0.702,
+        "retrograde": false,
+        "house": 8,
+        "wholeSignHouse": 8,
+        "isMeanNode": false
+      },
+      {
+        "body": "Jupiter",
+        "lon": 110.507351,
+        "sign": "Cancer",
+        "signIndex": 3,
+        "degInSign": 20.507,
+        "speed": -0.063,
+        "retrograde": true,
+        "house": 10,
+        "wholeSignHouse": 11,
+        "isMeanNode": false
+      },
+      {
+        "body": "Saturn",
+        "lon": 231.162683,
+        "sign": "Scorpio",
+        "signIndex": 7,
+        "degInSign": 21.163,
+        "speed": 0.007,
+        "retrograde": false,
+        "house": 3,
+        "wholeSignHouse": 3,
+        "isMeanNode": false
+      },
+      {
+        "body": "Uranus",
+        "lon": 114.134061,
+        "sign": "Cancer",
+        "signIndex": 3,
+        "degInSign": 24.134,
+        "speed": -0.029,
+        "retrograde": true,
+        "house": 10,
+        "wholeSignHouse": 11,
+        "isMeanNode": false
+      },
+      {
+        "body": "Neptune",
+        "lon": 208.048479,
+        "sign": "Libra",
+        "signIndex": 6,
+        "degInSign": 28.048,
+        "speed": -0.014,
+        "retrograde": true,
+        "house": 2,
+        "wholeSignHouse": 2,
+        "isMeanNode": false
+      },
+      {
+        "body": "Pluto",
+        "lon": 145.3231,
+        "sign": "Leo",
+        "signIndex": 4,
+        "degInSign": 25.323,
+        "speed": -0.024,
+        "retrograde": true,
+        "house": 12,
+        "wholeSignHouse": 12,
+        "isMeanNode": false
+      },
+      {
+        "body": "NorthNode",
+        "lon": 272.499864,
+        "sign": "Capricorn",
+        "signIndex": 9,
+        "degInSign": 2.5,
+        "speed": -0.053,
+        "retrograde": true,
+        "house": 4,
+        "wholeSignHouse": 5,
+        "isMeanNode": true
+      },
+      {
+        "body": "SouthNode",
+        "lon": 92.499864,
+        "sign": "Cancer",
+        "signIndex": 3,
+        "degInSign": 2.5,
+        "speed": -0.053,
+        "retrograde": true,
+        "house": 10,
+        "wholeSignHouse": 11,
+        "isMeanNode": true
+      }
+    ],
+    "houses": {
+      "system": "placidus",
+      "cusps": [
+        172.291269,
+        198.242857,
+        228.353212,
+        261.315133,
+        294.473979,
+        325.209053,
+        352.291269,
+        18.242857,
+        48.353212,
+        81.315133,
+        114.473979,
+        145.209053
+      ],
+      "cuspSigns": [
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces",
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Cancer",
+        "Leo"
+      ],
+      "angles": {
+        "ascendant": 172.291269,
+        "midheaven": 81.315133,
+        "descendant": 352.291269,
+        "imumCoeli": 261.315133
+      },
+      "ramc": 80.547122,
+      "obliquity": 23.445376,
+      "wholeSignCusps": [
+        150,
+        180,
+        210,
+        240,
+        270,
+        300,
+        330,
+        0,
+        30,
+        60,
+        90,
+        120
+      ],
+      "fallbackToWholeSign": false,
+      "fallbackReason": null
+    },
+    "placidusVsWholeSignShifts": [
+      {
+        "body": "Sun",
+        "placidusHouse": 6,
+        "wholeSignHouse": 7,
+        "angularProximity": null
+      },
+      {
+        "body": "Moon",
+        "placidusHouse": 7,
+        "wholeSignHouse": 8,
+        "angularProximity": null
+      },
+      {
+        "body": "Mercury",
+        "placidusHouse": 5,
+        "wholeSignHouse": 6,
+        "angularProximity": null
+      },
+      {
+        "body": "Venus",
+        "placidusHouse": 4,
+        "wholeSignHouse": 5,
+        "angularProximity": null
+      },
+      {
+        "body": "Jupiter",
+        "placidusHouse": 10,
+        "wholeSignHouse": 11,
+        "angularProximity": null
+      },
+      {
+        "body": "Uranus",
+        "placidusHouse": 10,
+        "wholeSignHouse": 11,
+        "angularProximity": null
+      }
+    ],
+    "sensitivity": {
+      "sensitiveWithin30Min": false,
+      "minutesToPrevSign": 109.731,
+      "minutesToNextSign": 37.708,
+      "ascAtMinus30": 166.17,
+      "ascAtPlus30": 178.424,
+      "scans": [
+        {
+          "minute": -30,
+          "ascendant": 166.17
+        },
+        {
+          "minute": -25,
+          "ascendant": 167.189
+        },
+        {
+          "minute": -20,
+          "ascendant": 168.209
+        },
+        {
+          "minute": -15,
+          "ascendant": 169.229
+        },
+        {
+          "minute": -10,
+          "ascendant": 170.249
+        },
+        {
+          "minute": -5,
+          "ascendant": 171.27
+        },
+        {
+          "minute": 0,
+          "ascendant": 172.291
+        },
+        {
+          "minute": 5,
+          "ascendant": 173.313
+        },
+        {
+          "minute": 10,
+          "ascendant": 174.335
+        },
+        {
+          "minute": 15,
+          "ascendant": 175.357
+        },
+        {
+          "minute": 20,
+          "ascendant": 176.379
+        },
+        {
+          "minute": 25,
+          "ascendant": 177.401
+        },
+        {
+          "minute": 30,
+          "ascendant": 178.424
+        }
+      ]
+    },
+    "sect": {
+      "type": "night",
+      "sunAboveHorizon": false,
+      "primaryLuminary": "Moon",
+      "inSectBenefic": "Venus",
+      "inSectMalefic": "Mars",
+      "outOfSectMalefic": "Saturn",
+      "note": "Night chart: Sun below the horizon; Venus is the in-sect benefic."
+    },
+    "distributions": {
+      "elements": {
+        "fire": 3,
+        "earth": 1,
+        "air": 2,
+        "water": 4
+      },
+      "modalities": {
+        "cardinal": 6,
+        "fixed": 3,
+        "mutable": 1
+      },
+      "hemispheres": {
+        "east": 5,
+        "west": 5,
+        "north": 5,
+        "south": 5
+      }
+    },
+    "dispositors": {
+      "classical": [
+        {
+          "planet": "Sun",
+          "sign": "Pisces",
+          "ruler": "Jupiter",
+          "chain": [
+            "Sun",
+            "Jupiter",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Moon",
+          "sign": "Aries",
+          "ruler": "Mars",
+          "chain": [
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Mercury",
+          "sign": "Aquarius",
+          "ruler": "Saturn",
+          "chain": [
+            "Mercury",
+            "Saturn",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Venus",
+          "sign": "Capricorn",
+          "ruler": "Saturn",
+          "chain": [
+            "Venus",
+            "Saturn",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Mars",
+          "sign": "Aries",
+          "ruler": "Mars",
+          "chain": [
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Jupiter",
+          "sign": "Cancer",
+          "ruler": "Moon",
+          "chain": [
+            "Jupiter",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Saturn",
+          "sign": "Scorpio",
+          "ruler": "Mars",
+          "chain": [
+            "Saturn",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Uranus",
+          "sign": "Cancer",
+          "ruler": "Moon",
+          "chain": [
+            "Uranus",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Neptune",
+          "sign": "Libra",
+          "ruler": "Venus",
+          "chain": [
+            "Neptune",
+            "Venus",
+            "Saturn",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Pluto",
+          "sign": "Leo",
+          "ruler": "Sun",
+          "chain": [
+            "Pluto",
+            "Sun",
+            "Jupiter",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        }
+      ],
+      "modern": [
+        {
+          "planet": "Sun",
+          "sign": "Pisces",
+          "ruler": "Neptune",
+          "chain": [
+            "Sun",
+            "Neptune",
+            "Venus",
+            "Saturn",
+            "Pluto",
+            "Sun"
+          ],
+          "endsIn": "loop"
+        },
+        {
+          "planet": "Moon",
+          "sign": "Aries",
+          "ruler": "Mars",
+          "chain": [
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Mercury",
+          "sign": "Aquarius",
+          "ruler": "Uranus",
+          "chain": [
+            "Mercury",
+            "Uranus",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Venus",
+          "sign": "Capricorn",
+          "ruler": "Saturn",
+          "chain": [
+            "Venus",
+            "Saturn",
+            "Pluto",
+            "Sun",
+            "Neptune",
+            "Venus"
+          ],
+          "endsIn": "loop"
+        },
+        {
+          "planet": "Mars",
+          "sign": "Aries",
+          "ruler": "Mars",
+          "chain": [
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Jupiter",
+          "sign": "Cancer",
+          "ruler": "Moon",
+          "chain": [
+            "Jupiter",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Saturn",
+          "sign": "Scorpio",
+          "ruler": "Pluto",
+          "chain": [
+            "Saturn",
+            "Pluto",
+            "Sun",
+            "Neptune",
+            "Venus",
+            "Saturn"
+          ],
+          "endsIn": "loop"
+        },
+        {
+          "planet": "Uranus",
+          "sign": "Cancer",
+          "ruler": "Moon",
+          "chain": [
+            "Uranus",
+            "Moon",
+            "Mars"
+          ],
+          "endsIn": "self"
+        },
+        {
+          "planet": "Neptune",
+          "sign": "Libra",
+          "ruler": "Venus",
+          "chain": [
+            "Neptune",
+            "Venus",
+            "Saturn",
+            "Pluto",
+            "Sun",
+            "Neptune"
+          ],
+          "endsIn": "loop"
+        },
+        {
+          "planet": "Pluto",
+          "sign": "Leo",
+          "ruler": "Sun",
+          "chain": [
+            "Pluto",
+            "Sun",
+            "Neptune",
+            "Venus",
+            "Saturn",
+            "Pluto"
+          ],
+          "endsIn": "loop"
+        }
+      ],
+      "selfDomiciled": [
+        "Mars"
+      ],
+      "mutualReceptions": []
+    },
+    "aspects": [
+      {
+        "kind": "major",
+        "a": "Venus",
+        "b": "Saturn",
+        "exactAngle": 60,
+        "actualAngle": 60.01,
+        "orb": 0.01,
+        "tight": true,
+        "maxOrb": 5
+      },
+      {
+        "kind": "minor",
+        "a": "Venus",
+        "b": "MC",
+        "exactAngle": 150,
+        "actualAngle": 150.143,
+        "orb": 0.143,
+        "tight": true,
+        "maxOrb": 3
+      },
+      {
+        "kind": "minor",
+        "a": "Saturn",
+        "b": "MC",
+        "exactAngle": 150,
+        "actualAngle": 149.848,
+        "orb": 0.152,
+        "tight": true,
+        "maxOrb": 3
+      },
+      {
+        "kind": "minor",
+        "a": "Sun",
+        "b": "Venus",
+        "exactAngle": 45,
+        "actualAngle": 44.576,
+        "orb": 0.424,
+        "tight": true,
+        "maxOrb": 3
+      },
+      {
+        "kind": "major",
+        "a": "Jupiter",
+        "b": "Saturn",
+        "exactAngle": 120,
+        "actualAngle": 120.655,
+        "orb": 0.655,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Venus",
+        "b": "Jupiter",
+        "exactAngle": 180,
+        "actualAngle": 179.335,
+        "orb": 0.665,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "ASC",
+        "b": "MC",
+        "exactAngle": 90,
+        "actualAngle": 90.976,
+        "orb": 0.976,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Mars",
+        "b": "Neptune",
+        "exactAngle": 180,
+        "actualAngle": 178.958,
+        "orb": 1.042,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Venus",
+        "b": "ASC",
+        "exactAngle": 120,
+        "actualAngle": 118.881,
+        "orb": 1.119,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Saturn",
+        "b": "ASC",
+        "exactAngle": 60,
+        "actualAngle": 58.871,
+        "orb": 1.129,
+        "tight": true,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Jupiter",
+        "b": "ASC",
+        "exactAngle": 60,
+        "actualAngle": 61.784,
+        "orb": 1.784,
+        "tight": true,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Uranus",
+        "b": "ASC",
+        "exactAngle": 60,
+        "actualAngle": 58.157,
+        "orb": 1.843,
+        "tight": true,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Neptune",
+        "b": "Pluto",
+        "exactAngle": 60,
+        "actualAngle": 62.725,
+        "orb": 2.725,
+        "tight": false,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Venus",
+        "b": "Uranus",
+        "exactAngle": 180,
+        "actualAngle": 177.038,
+        "orb": 2.962,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Saturn",
+        "b": "Uranus",
+        "exactAngle": 120,
+        "actualAngle": 117.029,
+        "orb": 2.971,
+        "tight": true,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Sun",
+        "b": "NorthNode",
+        "exactAngle": 60,
+        "actualAngle": 63.248,
+        "orb": 3.248,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Mars",
+        "b": "NorthNode",
+        "exactAngle": 120,
+        "actualAngle": 116.591,
+        "orb": 3.409,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Jupiter",
+        "b": "Uranus",
+        "exactAngle": 0,
+        "actualAngle": 3.627,
+        "orb": 3.627,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Mars",
+        "b": "Pluto",
+        "exactAngle": 120,
+        "actualAngle": 116.233,
+        "orb": 3.767,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Uranus",
+        "b": "Neptune",
+        "exactAngle": 90,
+        "actualAngle": 93.914,
+        "orb": 3.914,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Pluto",
+        "b": "MC",
+        "exactAngle": 60,
+        "actualAngle": 64.008,
+        "orb": 4.008,
+        "tight": false,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Saturn",
+        "b": "Pluto",
+        "exactAngle": 90,
+        "actualAngle": 85.84,
+        "orb": 4.16,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Neptune",
+        "b": "NorthNode",
+        "exactAngle": 60,
+        "actualAngle": 64.451,
+        "orb": 4.451,
+        "tight": false,
+        "maxOrb": 5
+      },
+      {
+        "kind": "major",
+        "a": "Mars",
+        "b": "Uranus",
+        "exactAngle": 90,
+        "actualAngle": 85.044,
+        "orb": 4.956,
+        "tight": false,
+        "maxOrb": 6
+      },
+      {
+        "kind": "major",
+        "a": "Moon",
+        "b": "NorthNode",
+        "exactAngle": 90,
+        "actualAngle": 95.248,
+        "orb": 5.248,
+        "tight": false,
+        "maxOrb": 8
+      },
+      {
+        "kind": "major",
+        "a": "Sun",
+        "b": "Neptune",
+        "exactAngle": 120,
+        "actualAngle": 127.7,
+        "orb": 7.7,
+        "tight": false,
+        "maxOrb": 8
+      }
+    ],
+    "unaspectedPlanets": [
+      {
+        "body": "Mercury",
+        "tightestMinorAspects": []
+      }
+    ],
+    "patternAudit": {
+      "strict": [
+        {
+          "pattern": "GrandTrine",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Three planets in mutual 120 degree trine."
+        },
+        {
+          "pattern": "Kite",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Grand trine plus a fourth planet sextile two trine points and opposite the third."
+        },
+        {
+          "pattern": "TSquare",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Opposition between two planets, both square a third apex planet."
+        },
+        {
+          "pattern": "Yod",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Sextile base with two quincunx aspects to an apex planet."
+        },
+        {
+          "pattern": "LearningTriangle",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Closed 90 + 120 + 150 degree triangle."
+        }
+      ],
+      "looseApp": [
+        {
+          "pattern": "GrandTrine",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Three planets in mutual 120 degree trine."
+        },
+        {
+          "pattern": "Kite",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Grand trine plus a fourth planet sextile two trine points and opposite the third."
+        },
+        {
+          "pattern": "TSquare",
+          "status": "marginal",
+          "planets": [
+            "Mars",
+            "Neptune",
+            "Uranus"
+          ],
+          "degrees": [
+            29.09,
+            208.048,
+            114.134
+          ],
+          "maxOrb": 4.956,
+          "note": "Opposition between two planets, both square a third apex planet."
+        },
+        {
+          "pattern": "Yod",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Sextile base with two quincunx aspects to an apex planet."
+        },
+        {
+          "pattern": "LearningTriangle",
+          "status": "absent",
+          "planets": [],
+          "degrees": [],
+          "maxOrb": 0,
+          "note": "Closed 90 + 120 + 150 degree triangle."
+        }
+      ],
+      "standards": {
+        "strictMaxOrb": 3,
+        "looseMaxOrb": 6
+      }
+    },
+    "houseFlyStars": [
+      {
+        "house": 1,
+        "cuspSign": "Virgo",
+        "cuspDegree": 22.291,
+        "planets": [],
+        "classicalRuler": "Mercury",
+        "classicalRulerHouse": 5,
+        "modernRuler": "Mercury",
+        "modernRulerHouse": 5
+      },
+      {
+        "house": 2,
+        "cuspSign": "Libra",
+        "cuspDegree": 18.243,
+        "planets": [
+          "Neptune"
+        ],
+        "classicalRuler": "Venus",
+        "classicalRulerHouse": 4,
+        "modernRuler": "Venus",
+        "modernRulerHouse": 4
+      },
+      {
+        "house": 3,
+        "cuspSign": "Scorpio",
+        "cuspDegree": 18.353,
+        "planets": [
+          "Saturn"
+        ],
+        "classicalRuler": "Mars",
+        "classicalRulerHouse": 8,
+        "modernRuler": "Pluto",
+        "modernRulerHouse": 12
+      },
+      {
+        "house": 4,
+        "cuspSign": "Sagittarius",
+        "cuspDegree": 21.315,
+        "planets": [
+          "Venus"
+        ],
+        "classicalRuler": "Jupiter",
+        "classicalRulerHouse": 10,
+        "modernRuler": "Jupiter",
+        "modernRulerHouse": 10
+      },
+      {
+        "house": 5,
+        "cuspSign": "Capricorn",
+        "cuspDegree": 24.474,
+        "planets": [
+          "Mercury"
+        ],
+        "classicalRuler": "Saturn",
+        "classicalRulerHouse": 3,
+        "modernRuler": "Saturn",
+        "modernRulerHouse": 3
+      },
+      {
+        "house": 6,
+        "cuspSign": "Aquarius",
+        "cuspDegree": 25.209,
+        "planets": [
+          "Sun"
+        ],
+        "classicalRuler": "Saturn",
+        "classicalRulerHouse": 3,
+        "modernRuler": "Uranus",
+        "modernRulerHouse": 10
+      },
+      {
+        "house": 7,
+        "cuspSign": "Pisces",
+        "cuspDegree": 22.291,
+        "planets": [
+          "Moon"
+        ],
+        "classicalRuler": "Jupiter",
+        "classicalRulerHouse": 10,
+        "modernRuler": "Neptune",
+        "modernRulerHouse": 2
+      },
+      {
+        "house": 8,
+        "cuspSign": "Aries",
+        "cuspDegree": 18.243,
+        "planets": [
+          "Mars"
+        ],
+        "classicalRuler": "Mars",
+        "classicalRulerHouse": 8,
+        "modernRuler": "Mars",
+        "modernRulerHouse": 8
+      },
+      {
+        "house": 9,
+        "cuspSign": "Taurus",
+        "cuspDegree": 18.353,
+        "planets": [],
+        "classicalRuler": "Venus",
+        "classicalRulerHouse": 4,
+        "modernRuler": "Venus",
+        "modernRulerHouse": 4
+      },
+      {
+        "house": 10,
+        "cuspSign": "Gemini",
+        "cuspDegree": 21.315,
+        "planets": [
+          "Jupiter",
+          "Uranus"
+        ],
+        "classicalRuler": "Mercury",
+        "classicalRulerHouse": 5,
+        "modernRuler": "Mercury",
+        "modernRulerHouse": 5
+      },
+      {
+        "house": 11,
+        "cuspSign": "Cancer",
+        "cuspDegree": 24.474,
+        "planets": [],
+        "classicalRuler": "Moon",
+        "classicalRulerHouse": 7,
+        "modernRuler": "Moon",
+        "modernRulerHouse": 7
+      },
+      {
+        "house": 12,
+        "cuspSign": "Leo",
+        "cuspDegree": 25.209,
+        "planets": [
+          "Pluto"
+        ],
+        "classicalRuler": "Sun",
+        "classicalRulerHouse": 6,
+        "modernRuler": "Sun",
+        "modernRulerHouse": 6
+      }
+    ],
+    "annualProfections": [
+      {
+        "year": 1976,
+        "age": 21,
+        "house": 10,
+        "sign": "Gemini",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 1977,
+        "age": 22,
+        "house": 11,
+        "sign": "Cancer",
+        "lord": "Moon",
+        "lordNatalPlacement": {
+          "body": "Moon",
+          "sign": "Aries",
+          "house": 7
+        }
+      },
+      {
+        "year": 1978,
+        "age": 23,
+        "house": 12,
+        "sign": "Leo",
+        "lord": "Sun",
+        "lordNatalPlacement": {
+          "body": "Sun",
+          "sign": "Pisces",
+          "house": 6
+        }
+      },
+      {
+        "year": 1979,
+        "age": 24,
+        "house": 1,
+        "sign": "Virgo",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 1980,
+        "age": 25,
+        "house": 2,
+        "sign": "Libra",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      },
+      {
+        "year": 1981,
+        "age": 26,
+        "house": 3,
+        "sign": "Scorpio",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 1982,
+        "age": 27,
+        "house": 4,
+        "sign": "Sagittarius",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 1983,
+        "age": 28,
+        "house": 5,
+        "sign": "Capricorn",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 1984,
+        "age": 29,
+        "house": 6,
+        "sign": "Aquarius",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 1985,
+        "age": 30,
+        "house": 7,
+        "sign": "Pisces",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 1986,
+        "age": 31,
+        "house": 8,
+        "sign": "Aries",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 1987,
+        "age": 32,
+        "house": 9,
+        "sign": "Taurus",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      },
+      {
+        "year": 1988,
+        "age": 33,
+        "house": 10,
+        "sign": "Gemini",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 1989,
+        "age": 34,
+        "house": 11,
+        "sign": "Cancer",
+        "lord": "Moon",
+        "lordNatalPlacement": {
+          "body": "Moon",
+          "sign": "Aries",
+          "house": 7
+        }
+      },
+      {
+        "year": 1990,
+        "age": 35,
+        "house": 12,
+        "sign": "Leo",
+        "lord": "Sun",
+        "lordNatalPlacement": {
+          "body": "Sun",
+          "sign": "Pisces",
+          "house": 6
+        }
+      },
+      {
+        "year": 1991,
+        "age": 36,
+        "house": 1,
+        "sign": "Virgo",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 1992,
+        "age": 37,
+        "house": 2,
+        "sign": "Libra",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      },
+      {
+        "year": 1993,
+        "age": 38,
+        "house": 3,
+        "sign": "Scorpio",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 1994,
+        "age": 39,
+        "house": 4,
+        "sign": "Sagittarius",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 1995,
+        "age": 40,
+        "house": 5,
+        "sign": "Capricorn",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 1996,
+        "age": 41,
+        "house": 6,
+        "sign": "Aquarius",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 1997,
+        "age": 42,
+        "house": 7,
+        "sign": "Pisces",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 1998,
+        "age": 43,
+        "house": 8,
+        "sign": "Aries",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 1999,
+        "age": 44,
+        "house": 9,
+        "sign": "Taurus",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      },
+      {
+        "year": 2000,
+        "age": 45,
+        "house": 10,
+        "sign": "Gemini",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 2001,
+        "age": 46,
+        "house": 11,
+        "sign": "Cancer",
+        "lord": "Moon",
+        "lordNatalPlacement": {
+          "body": "Moon",
+          "sign": "Aries",
+          "house": 7
+        }
+      },
+      {
+        "year": 2002,
+        "age": 47,
+        "house": 12,
+        "sign": "Leo",
+        "lord": "Sun",
+        "lordNatalPlacement": {
+          "body": "Sun",
+          "sign": "Pisces",
+          "house": 6
+        }
+      },
+      {
+        "year": 2003,
+        "age": 48,
+        "house": 1,
+        "sign": "Virgo",
+        "lord": "Mercury",
+        "lordNatalPlacement": {
+          "body": "Mercury",
+          "sign": "Aquarius",
+          "house": 5
+        }
+      },
+      {
+        "year": 2004,
+        "age": 49,
+        "house": 2,
+        "sign": "Libra",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      },
+      {
+        "year": 2005,
+        "age": 50,
+        "house": 3,
+        "sign": "Scorpio",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 2006,
+        "age": 51,
+        "house": 4,
+        "sign": "Sagittarius",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 2007,
+        "age": 52,
+        "house": 5,
+        "sign": "Capricorn",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 2008,
+        "age": 53,
+        "house": 6,
+        "sign": "Aquarius",
+        "lord": "Saturn",
+        "lordNatalPlacement": {
+          "body": "Saturn",
+          "sign": "Scorpio",
+          "house": 3
+        }
+      },
+      {
+        "year": 2009,
+        "age": 54,
+        "house": 7,
+        "sign": "Pisces",
+        "lord": "Jupiter",
+        "lordNatalPlacement": {
+          "body": "Jupiter",
+          "sign": "Cancer",
+          "house": 10
+        }
+      },
+      {
+        "year": 2010,
+        "age": 55,
+        "house": 8,
+        "sign": "Aries",
+        "lord": "Mars",
+        "lordNatalPlacement": {
+          "body": "Mars",
+          "sign": "Aries",
+          "house": 8
+        }
+      },
+      {
+        "year": 2011,
+        "age": 56,
+        "house": 9,
+        "sign": "Taurus",
+        "lord": "Venus",
+        "lordNatalPlacement": {
+          "body": "Venus",
+          "sign": "Capricorn",
+          "house": 4
+        }
+      }
+    ],
+    "outerTransits": [
+      {
+        "year": 2004,
+        "transitPlanet": "Uranus",
+        "aspect": "conjunction",
+        "natalPoint": "Sun",
+        "exactDegrees": 335.748,
+        "date": "2004-04-20",
+        "orb": 0
+      },
+      {
+        "year": 1987,
+        "transitPlanet": "Neptune",
+        "aspect": "square",
+        "natalPoint": "Moon",
+        "exactDegrees": 277.749,
+        "date": "1987-05-11",
+        "orb": 0.002
+      },
+      {
+        "year": 2001,
+        "transitPlanet": "Jupiter",
+        "aspect": "conjunction",
+        "natalPoint": "MC",
+        "exactDegrees": 81.317,
+        "date": "2001-06-05",
+        "orb": 0.002
+      },
+      {
+        "year": 1978,
+        "transitPlanet": "Uranus",
+        "aspect": "square",
+        "natalPoint": "Mercury",
+        "exactDegrees": 224.357,
+        "date": "1978-05-06",
+        "orb": 0.004
+      },
+      {
+        "year": 2003,
+        "transitPlanet": "Saturn",
+        "aspect": "square",
+        "natalPoint": "ASC",
+        "exactDegrees": 82.288,
+        "date": "2003-03-07",
+        "orb": 0.004
+      },
+      {
+        "year": 1981,
+        "transitPlanet": "Saturn",
+        "aspect": "square",
+        "natalPoint": "Venus",
+        "exactDegrees": 201.168,
+        "date": "1981-12-27",
+        "orb": 0.005
+      },
+      {
+        "year": 1988,
+        "transitPlanet": "Jupiter",
+        "aspect": "square",
+        "natalPoint": "Mercury",
+        "exactDegrees": 44.356,
+        "date": "1988-05-10",
+        "orb": 0.005
+      },
+      {
+        "year": 1998,
+        "transitPlanet": "Pluto",
+        "aspect": "square",
+        "natalPoint": "Sun",
+        "exactDegrees": 245.753,
+        "date": "1998-07-05",
+        "orb": 0.005
+      },
+      {
+        "year": 1980,
+        "transitPlanet": "Saturn",
+        "aspect": "opposition",
+        "natalPoint": "Moon",
+        "exactDegrees": 187.741,
+        "date": "1980-12-01",
+        "orb": 0.006
+      },
+      {
+        "year": 2000,
+        "transitPlanet": "Jupiter",
+        "aspect": "square",
+        "natalPoint": "Sun",
+        "exactDegrees": 65.754,
+        "date": "2000-12-01",
+        "orb": 0.006
+      },
+      {
+        "year": 1977,
+        "transitPlanet": "Jupiter",
+        "aspect": "square",
+        "natalPoint": "Sun",
+        "exactDegrees": 65.755,
+        "date": "1977-05-01",
+        "orb": 0.007
+      },
+      {
+        "year": 1994,
+        "transitPlanet": "Jupiter",
+        "aspect": "square",
+        "natalPoint": "Mercury",
+        "exactDegrees": 224.369,
+        "date": "1994-02-15",
+        "orb": 0.007
+      },
+      {
+        "year": 1999,
+        "transitPlanet": "Uranus",
+        "aspect": "conjunction",
+        "natalPoint": "Mercury",
+        "exactDegrees": 314.368,
+        "date": "1999-08-19",
+        "orb": 0.007
+      },
+      {
+        "year": 1986,
+        "transitPlanet": "Uranus",
+        "aspect": "square",
+        "natalPoint": "ASC",
+        "exactDegrees": 262.283,
+        "date": "1986-04-11",
+        "orb": 0.008
+      },
+      {
+        "year": 2004,
+        "transitPlanet": "Jupiter",
+        "aspect": "opposition",
+        "natalPoint": "Moon",
+        "exactDegrees": 187.756,
+        "date": "2004-11-01",
+        "orb": 0.008
+      },
+      {
+        "year": 2008,
+        "transitPlanet": "Jupiter",
+        "aspect": "conjunction",
+        "natalPoint": "Venus",
+        "exactDegrees": 291.18,
+        "date": "2008-11-26",
+        "orb": 0.008
+      },
+      {
+        "year": 2008,
+        "transitPlanet": "Uranus",
+        "aspect": "square",
+        "natalPoint": "MC",
+        "exactDegrees": 351.307,
+        "date": "2008-08-28",
+        "orb": 0.008
+      },
+      {
+        "year": 1992,
+        "transitPlanet": "Saturn",
+        "aspect": "conjunction",
+        "natalPoint": "Mercury",
+        "exactDegrees": 314.352,
+        "date": "1992-08-18",
+        "orb": 0.009
+      },
+      {
+        "year": 2004,
+        "transitPlanet": "Neptune",
+        "aspect": "conjunction",
+        "natalPoint": "Mercury",
+        "exactDegrees": 314.351,
+        "date": "2004-07-24",
+        "orb": 0.01
+      },
+      {
+        "year": 1980,
+        "transitPlanet": "Pluto",
+        "aspect": "square",
+        "natalPoint": "Venus",
+        "exactDegrees": 201.184,
+        "date": "1980-10-02",
+        "orb": 0.011
+      }
+    ],
+    "engineNotes": [
+      "Longitudes are geocentric tropical true-ecliptic-of-date from astronomy-engine J2000 vectors rotated by Rotation_EQJ_ECT.",
+      "Mean node per Meeus chapter 47; the nodes are explicitly labelled meanNode.",
+      "Placidus cusps computed by semi-arc iteration to 1e-6 degrees; whole-sign cusps reported alongside."
+    ]
+  },
+  "ziwei": {
+    "schemaVersion": "1.0.0",
+    "generatedAt": "2026-12-03T18:14:44.608Z",
+    "system": "ziwei",
+    "inputSummary": {
+      "date": "1955-02-24",
+      "time": "19:15",
+      "tz": "-08:00",
+      "city": "San Francisco",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "gender": "male",
+      "confidence": "A",
+      "years": [
+        1976,
+        2011
+      ]
+    },
+    "inputGate": {
+      "confidence": "A",
+      "requestedConfidence": "A",
+      "modules": {
+        "bazi": "full",
+        "astro": "full",
+        "ziwei": "full"
+      },
+      "timeProvided": true,
+      "chinaDstWarning": {
+        "detected": false,
+        "detail": null,
+        "window": null
+      },
+      "trueSolarTime": {
+        "civilTime": "19:15",
+        "trueSolarTime": "18:52",
+        "offsetMinutes": -23.32,
+        "longitudeCorrectionMinutes": -9.68,
+        "equationOfTimeMinutes": -13.64,
+        "standardMeridian": -120,
+        "crossesShichenBoundary": true,
+        "civilShichenIndex": 10,
+        "trueSolarShichenIndex": 9
+      },
+      "warnings": [
+        "True solar time 18:52 crosses a 时辰 boundary relative to civil time 19:15 (offset -23.32 min); verify the hour pillar."
+      ]
+    },
+    "solarDate": "1955-2-24",
+    "lunarDate": "一九五五年二月初三",
+    "chineseDate": "乙未 己卯 丙辰 戊戌",
+    "time": "戌时",
+    "timeRange": "19:00~21:00",
+    "timeIndex": 10,
+    "fiveElementsClass": "金四局",
+    "soul": "武曲",
+    "body": "天相",
+    "mingPalaceBranch": "巳",
+    "shenPalaceBranch": "丑",
+    "palaces": [
+      {
+        "index": 0,
+        "name": "子女",
+        "earthlyBranch": "寅",
+        "heavenlyStem": "戊",
+        "isBodyPalace": false,
+        "majorStars": [],
+        "minorStars": [
+          {
+            "name": "文曲",
+            "type": "soft",
+            "brightness": "平"
+          },
+          {
+            "name": "陀罗",
+            "type": "tough",
+            "brightness": "陷"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "天喜",
+            "type": "flower"
+          },
+          {
+            "name": "天姚",
+            "type": "flower"
+          }
+        ],
+        "decadal": {
+          "range": [
+            34,
+            43
+          ],
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅"
+        }
+      },
+      {
+        "index": 1,
+        "name": "夫妻",
+        "earthlyBranch": "卯",
+        "heavenlyStem": "己",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "天府",
+            "type": "major",
+            "brightness": "得"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "禄存",
+            "type": "lucun"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "天贵",
+            "type": "adjective"
+          },
+          {
+            "name": "凤阁",
+            "type": "adjective"
+          },
+          {
+            "name": "蜚廉",
+            "type": "adjective"
+          },
+          {
+            "name": "年解",
+            "type": "helper"
+          }
+        ],
+        "decadal": {
+          "range": [
+            24,
+            33
+          ],
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯"
+        }
+      },
+      {
+        "index": 2,
+        "name": "兄弟",
+        "earthlyBranch": "辰",
+        "heavenlyStem": "庚",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "太阴",
+            "type": "major",
+            "brightness": "陷",
+            "mutagen": "忌"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "擎羊",
+            "type": "tough",
+            "brightness": "庙"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "台辅",
+            "type": "adjective"
+          },
+          {
+            "name": "天官",
+            "type": "adjective"
+          },
+          {
+            "name": "天德",
+            "type": "adjective"
+          },
+          {
+            "name": "寡宿",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            14,
+            23
+          ],
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰"
+        }
+      },
+      {
+        "index": 3,
+        "name": "命宫",
+        "earthlyBranch": "巳",
+        "heavenlyStem": "辛",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "廉贞",
+            "type": "major",
+            "brightness": "陷"
+          },
+          {
+            "name": "贪狼",
+            "type": "major",
+            "brightness": "陷"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "左辅",
+            "type": "soft"
+          },
+          {
+            "name": "天马",
+            "type": "tianma"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "天月",
+            "type": "adjective"
+          },
+          {
+            "name": "旬空",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            4,
+            13
+          ],
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳"
+        }
+      },
+      {
+        "index": 4,
+        "name": "父母",
+        "earthlyBranch": "午",
+        "heavenlyStem": "壬",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "巨门",
+            "type": "major",
+            "brightness": "旺"
+          }
+        ],
+        "minorStars": [],
+        "adjectiveStars": [
+          {
+            "name": "天厨",
+            "type": "adjective"
+          },
+          {
+            "name": "截路",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            114,
+            123
+          ],
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午"
+        }
+      },
+      {
+        "index": 5,
+        "name": "福德",
+        "earthlyBranch": "未",
+        "heavenlyStem": "癸",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "天相",
+            "type": "major",
+            "brightness": "得"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "火星",
+            "type": "tough",
+            "brightness": "利"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "三台",
+            "type": "adjective"
+          },
+          {
+            "name": "八座",
+            "type": "adjective"
+          },
+          {
+            "name": "华盖",
+            "type": "adjective"
+          },
+          {
+            "name": "空亡",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            104,
+            113
+          ],
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未"
+        }
+      },
+      {
+        "index": 6,
+        "name": "田宅",
+        "earthlyBranch": "申",
+        "heavenlyStem": "甲",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "天同",
+            "type": "major",
+            "brightness": "旺"
+          },
+          {
+            "name": "天梁",
+            "type": "major",
+            "brightness": "陷",
+            "mutagen": "权"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "天钺",
+            "type": "soft"
+          },
+          {
+            "name": "铃星",
+            "type": "tough",
+            "brightness": "陷"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "红鸾",
+            "type": "flower"
+          },
+          {
+            "name": "解神",
+            "type": "helper"
+          },
+          {
+            "name": "天寿",
+            "type": "adjective"
+          },
+          {
+            "name": "天巫",
+            "type": "adjective"
+          },
+          {
+            "name": "天福",
+            "type": "adjective"
+          },
+          {
+            "name": "天空",
+            "type": "adjective"
+          },
+          {
+            "name": "孤辰",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            94,
+            103
+          ],
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申"
+        }
+      },
+      {
+        "index": 7,
+        "name": "官禄",
+        "earthlyBranch": "酉",
+        "heavenlyStem": "乙",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "武曲",
+            "type": "major",
+            "brightness": "利"
+          },
+          {
+            "name": "七杀",
+            "type": "major",
+            "brightness": "旺"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "右弼",
+            "type": "soft"
+          },
+          {
+            "name": "地劫",
+            "type": "tough"
+          }
+        ],
+        "adjectiveStars": [],
+        "decadal": {
+          "range": [
+            84,
+            93
+          ],
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉"
+        }
+      },
+      {
+        "index": 8,
+        "name": "仆役",
+        "earthlyBranch": "戌",
+        "heavenlyStem": "丙",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "太阳",
+            "type": "major",
+            "brightness": "不"
+          }
+        ],
+        "minorStars": [],
+        "adjectiveStars": [
+          {
+            "name": "天刑",
+            "type": "adjective"
+          },
+          {
+            "name": "天伤",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            74,
+            83
+          ],
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌"
+        }
+      },
+      {
+        "index": 9,
+        "name": "迁移",
+        "earthlyBranch": "亥",
+        "heavenlyStem": "丁",
+        "isBodyPalace": false,
+        "majorStars": [],
+        "minorStars": [],
+        "adjectiveStars": [
+          {
+            "name": "龙池",
+            "type": "adjective"
+          },
+          {
+            "name": "天哭",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            64,
+            73
+          ],
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥"
+        }
+      },
+      {
+        "index": 10,
+        "name": "疾厄",
+        "earthlyBranch": "子",
+        "heavenlyStem": "戊",
+        "isBodyPalace": false,
+        "majorStars": [
+          {
+            "name": "天机",
+            "type": "major",
+            "brightness": "庙",
+            "mutagen": "禄"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "文昌",
+            "type": "soft",
+            "brightness": "得"
+          },
+          {
+            "name": "天魁",
+            "type": "soft"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "咸池",
+            "type": "flower"
+          },
+          {
+            "name": "天才",
+            "type": "adjective"
+          },
+          {
+            "name": "封诰",
+            "type": "adjective"
+          },
+          {
+            "name": "月德",
+            "type": "adjective"
+          },
+          {
+            "name": "阴煞",
+            "type": "adjective"
+          },
+          {
+            "name": "天使",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            54,
+            63
+          ],
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子"
+        }
+      },
+      {
+        "index": 11,
+        "name": "财帛",
+        "earthlyBranch": "丑",
+        "heavenlyStem": "己",
+        "isBodyPalace": true,
+        "majorStars": [
+          {
+            "name": "紫微",
+            "type": "major",
+            "brightness": "庙",
+            "mutagen": "科"
+          },
+          {
+            "name": "破军",
+            "type": "major",
+            "brightness": "旺"
+          }
+        ],
+        "minorStars": [
+          {
+            "name": "地空",
+            "type": "tough"
+          }
+        ],
+        "adjectiveStars": [
+          {
+            "name": "恩光",
+            "type": "adjective"
+          },
+          {
+            "name": "破碎",
+            "type": "adjective"
+          },
+          {
+            "name": "天虚",
+            "type": "adjective"
+          }
+        ],
+        "decadal": {
+          "range": [
+            44,
+            53
+          ],
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑"
+        }
+      }
+    ],
+    "powerVsHarvestAudit": {
+      "auspicious": {
+        "stars": [
+          "左辅",
+          "右弼"
+        ],
+        "count": 2
+      },
+      "malefics": {
+        "stars": [
+          "地空",
+          "地劫"
+        ],
+        "count": 2
+      },
+      "transformations": {
+        "lu": [],
+        "quan": [],
+        "ke": [
+          "紫微"
+        ],
+        "ji": [],
+        "count": 1
+      },
+      "verdict": "balanced",
+      "note": "Counted across core palaces 命宫/迁移/官禄/财帛: 2 auspicious vs 2 malefic stars."
+    },
+    "daXian": [
+      {
+        "index": 0,
+        "range": [
+          34,
+          43
+        ],
+        "palace": "子女",
+        "heavenlyStem": "戊",
+        "earthlyBranch": "寅"
+      },
+      {
+        "index": 1,
+        "range": [
+          24,
+          33
+        ],
+        "palace": "夫妻",
+        "heavenlyStem": "己",
+        "earthlyBranch": "卯"
+      },
+      {
+        "index": 2,
+        "range": [
+          14,
+          23
+        ],
+        "palace": "兄弟",
+        "heavenlyStem": "庚",
+        "earthlyBranch": "辰"
+      },
+      {
+        "index": 3,
+        "range": [
+          4,
+          13
+        ],
+        "palace": "命宫",
+        "heavenlyStem": "辛",
+        "earthlyBranch": "巳"
+      },
+      {
+        "index": 4,
+        "range": [
+          114,
+          123
+        ],
+        "palace": "父母",
+        "heavenlyStem": "壬",
+        "earthlyBranch": "午"
+      },
+      {
+        "index": 5,
+        "range": [
+          104,
+          113
+        ],
+        "palace": "福德",
+        "heavenlyStem": "癸",
+        "earthlyBranch": "未"
+      },
+      {
+        "index": 6,
+        "range": [
+          94,
+          103
+        ],
+        "palace": "田宅",
+        "heavenlyStem": "甲",
+        "earthlyBranch": "申"
+      },
+      {
+        "index": 7,
+        "range": [
+          84,
+          93
+        ],
+        "palace": "官禄",
+        "heavenlyStem": "乙",
+        "earthlyBranch": "酉"
+      },
+      {
+        "index": 8,
+        "range": [
+          74,
+          83
+        ],
+        "palace": "仆役",
+        "heavenlyStem": "丙",
+        "earthlyBranch": "戌"
+      },
+      {
+        "index": 9,
+        "range": [
+          64,
+          73
+        ],
+        "palace": "迁移",
+        "heavenlyStem": "丁",
+        "earthlyBranch": "亥"
+      },
+      {
+        "index": 10,
+        "range": [
+          54,
+          63
+        ],
+        "palace": "疾厄",
+        "heavenlyStem": "戊",
+        "earthlyBranch": "子"
+      },
+      {
+        "index": 11,
+        "range": [
+          44,
+          53
+        ],
+        "palace": "财帛",
+        "heavenlyStem": "己",
+        "earthlyBranch": "丑"
+      }
+    ],
+    "engineNotes": [
+      "Generated with iztro bySolar, fixLeap enabled, zh-CN output.",
+      "Birth hour mapped to time index 10 (戌时)."
+    ]
+  },
+  "conflicts": [
+    {
+      "id": "terminology-01",
+      "category": "terminology_minggong",
+      "severity": "info",
+      "title": "八字与紫微「命宫」同落 巳，但计算公式不同",
+      "systems": [
+        "bazi",
+        "ziwei"
+      ],
+      "summary": "两套体系的「命宫」并非同一概念。八字按月支与时支公式推导（且古籍流派间公式本身不统一），紫微按农历生月与生时安星。严禁跨体系混用「命宫」一词，即便地支巧合同宫也不构成互相印证。",
+      "verificationQuestion": "引用「命宫」时，是否已明确标注属于八字口径还是紫微口径？"
+    },
+    {
+      "id": "calendar-02",
+      "category": "calendar_month_boundary",
+      "severity": "high",
+      "title": "月柱历法分歧：八字节气月 戊寅 vs 紫微农历月 己卯",
+      "systems": [
+        "bazi",
+        "ziwei"
+      ],
+      "summary": "八字月柱严格按天文节气（交节时刻）切分，紫微斗数按农历月日切分。出生在节气与农历初一交错区间时，出现不同月柱属于正常历法差异，两套体系各自严守本门输入即可。",
+      "verificationQuestion": "原始出生日期是否确认无误，且已核对最近交节时刻的先后顺序？"
+    },
+    {
+      "id": "timeline-03",
+      "category": "timeline_transition_offset",
+      "severity": "medium",
+      "title": "大运与大限换挡存在时间差（最大偏差 3 年）",
+      "systems": [
+        "bazi",
+        "ziwei"
+      ],
+      "summary": "八字大运按出生至相邻节气的精确天数换算交运日期，紫微大限按五行局与虚岁整十年切档。两者相差 1 到 3 年属正常机制差异，对账时须铺在同一条公历时间轴上比较。",
+      "verificationQuestion": "回顾既往重大人生转折年，实际体感更贴近八字交运年还是紫微换大限年？"
+    }
+  ],
+  "disclosure": [
+    "Cantong compares systems. It does not prove that any system describes a person.",
+    "A disagreement between systems is recorded as a conflict, not silently averaged away.",
+    "Each chart is generated from a fixed offset timezone; historical tz database rules are not consulted.",
+    "All output is deterministic given the same input except for the generatedAt timestamp."
+  ]
+}
