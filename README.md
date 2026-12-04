@@ -1,40 +1,100 @@
-# 参同 · Cantong
+<div align="center">
+<img src="assets/logo.svg" alt="参同" width="84" height="84">
 
-典出《周易参同契》「三家相参而同」。项目把纯八字、西洋星盘、紫微斗数放进同一套盲测与对账流程，用 `A -> A + B` 反惯性模型做自我拆解，配套全 MIT、零编译的 TypeScript 排盘底座与按需知识库。
+# 参同
 
-[English](./README.en.md) · [6 步上手指南](./framework/05-newbie-6-step-guide.md) · [方法论手册](./framework/00-epistemic-boundary.md) · [三体系知识库](./knowledge/README.md) · [Steve Jobs 完整样例](./examples/steve-jobs-1955/README.md) · [网页端提示词包](./prompts/web-zero-code-pack.md)
+**八字、星盘、紫微，各算各的，再对着现实打分。**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Node >= 20](https://img.shields.io/badge/Node-%3E%3D20-339933.svg)](https://nodejs.org/)
-[![Pure TypeScript MIT](https://img.shields.io/badge/Stack-TypeScript%20(MIT)-3178C6.svg)](./package.json)
+排盘交给代码，盲断交给隔离窗口，打脸交给真实记录。
 
-## 为什么直接让 AI 解盘容易失真
+[![License: MIT](https://img.shields.io/badge/license-MIT-b5651d?style=flat-square)](./LICENSE)
+[![Node >= 20](https://img.shields.io/badge/node-%3E%3D20-5c6b4a?style=flat-square)](https://nodejs.org/)
+[![Three systems](https://img.shields.io/badge/systems-BaZi%20%C3%97%20Astro%20%C3%97%20Ziwei-8a6a4f?style=flat-square)](./package.json)
 
-把出生时间发到平时聊过天的 AI 窗口里，模型通常能给出一份读起来很准的报告。这种准感多半来自三个环节的叠加：每颗星和每个十神都有五到十种传统词义，总能挑出贴合的说法；模型能从历史对话或账号记忆里读到你的职业、关系和近期困扰，顺着已知答案倒推盘面；如果把八字、星盘、紫微塞进同一个对话框一起解，模型还会在三套体系之间互相借词，拼出看似一致的共振。
+**中文** | [English](./README.en.md)
 
-GitHub 上已有不少成熟的排盘库和 AI 算命工具。《参同》把重点放在验证体系本身，代码只负责算出确定性数据、切开上下文并暴露冲突，让整个拆解过程可查证、可打脸，最后退出玄学语言回到日常规则。
+[6 步上手指南](./framework/05-newbie-6-step-guide.md) · [边界与方法论](./framework/00-epistemic-boundary.md) · [三体系知识库](./knowledge/README.md) · [乔布斯样板间](./examples/steve-jobs-1955/README.md) · [网页端提示词包](./prompts/web-zero-code-pack.md)
+</div>
 
-## 核心设计：三重交叉验证与 A -> A + B 模型
+---
 
-先交代清楚口径。传统术语里只有八字讲「喜用神」，把喜用神（制衡过满能量）与进化占星的南北交轴线、紫微的主干外围分布打通，是借《道德经》「反者道之动，弱者道之用」搭起来的现代跨界自省模型，属于待验证的假设，不冒充古典原教旨。
+## 为什么会有这个仓库
+
+把出生时间贴进平时聊天的 AI 窗口，多半能收到一份读起来很准的报告。准的原因并不神秘：一颗星、一个十神本来就有好几种传统说法，总有一句对得上；窗口里留着你的职业、关系和近况，模型会顺着答案倒推盘面；三套体系再塞进同一个对话，术语互相借，最后拼出一种听上去很和谐的共识。
+
+《参同》反过来做。三套系统先各自算清楚，再背靠背各说各话，最后拿没给模型看过的真实经历打分。代码只干一件事：把确定性的数据算准，把三份盘切干净，把冲突摆到桌面上。
+
+## 三套体系，各算各的
+
+| 体系 | 算出来的东西 | 这一路回答什么 | 配套知识库 |
+| :--- | :--- | :--- | :--- |
+| **八字** | 四柱、藏干、暗合、空亡、刑冲合害穿，节气精确到秒，大运与流年 | 天干地支的旺衰，月令给的气候 | [`knowledge/bazi/`](./knowledge/bazi/) |
+| **西洋星盘** | 行星与轴点度数、Placidus 与 Whole Sign 双宫制、昼夜盘、定位星、互容、空相、两套容许度 | 行星结构，人际与舞台的分工 | [`knowledge/astro/`](./knowledge/astro/) |
+| **紫微斗数** | 十二宫、十四主星与辅星、四化、大限流年、主干四宫与外围八宫 | 宫位分布，人生阶段的换挡 | [`knowledge/ziwei/`](./knowledge/ziwei/) |
+
+知识库按需查行，不整库灌入。每个体系只翻自己那一本，避免术语串味。
+
+## A -> A + B：先把惯性看清楚
+
+传统术语里只有八字讲「喜用神」。把喜用神（制衡过满能量的那一行）、进化占星的南北交轴线、紫微的主干与外围分布放到一起看，是借《道德经》「反者道之动，弱者道之用」搭起来的现代跨界模型，属于待验证的假设，不冒充古书原话。
+
+说得直白些：默认用得最顺的那套习惯叫 A，用来拉住它的补丁叫 B。盘面只负责指出 A 和 B 大致长什么样，B 该不该加、加多少，得用现实记录来定。
+
+- 八字：喜用神指向制衡过满能量的那一行，是 B 的候选方向。
+- 星盘：南北交轴线指向从旧习惯走向新出口的路。
+- 紫微：主干四宫与外围八宫的资源分布，提示该补哪一类支持。
+
+## 三层隔离
 
 ![参同三重交叉验证架构图](./assets/architecture-zh.svg)
 
-整套流程按三层隔离依次推进，每层各有独立文档：
+图从上到下就是三次隔离：算数、盲断、对账。每一层都有独立文档，没有一步靠模型自由发挥。
 
-**第一重：盘内验真**（[02 号手册](./framework/02-intra-chart-verification.md)），不拿单个太阳星座、日主或命宫主星下结论。八字核对精确节气、暗合、空亡与刑冲合害穿；星盘核对昼夜盘（Sect）、Placidus 与 Whole Sign 双宫制换宫、定位星树、互容、空相行星，以及严格与宽松两套容许度下的格局成立情况；紫微核对 `timeIndex` 边界与主干四宫、外围八宫的资源分布。具体领域统一按四步展开：理想底色、实际结构、盲区陷阱、盘内解药。
+**第一层 盘内验真**（[02 号手册](./framework/02-intra-chart-verification.md)），不拿单个太阳星座、日主或命宫主星下结论。八字对节气、暗合、空亡与刑冲合害穿；星盘对昼夜盘、双宫制换宫、定位星树、互容、空相行星与两套容许度；紫微对 `timeIndex` 边界和主干外围的资源分布。
 
-**第二重：三家背靠背参同**（[03 号手册](./framework/03-cross-system-cantong.md)），CLI 用 `--split` 生成三份互不包含彼此字段的 JSON 切片。三路推演在独立上下文里各自完稿，且各自只按命中项查阅对应目录的知识库。第四个合议视角只负责比对共识与记录冲突，不许回头修改前三份原稿，也不许对 180 度唱反调的年份做圆话调和。
+**第二层 三家背靠背**（[03 号手册](./framework/03-cross-system-cantong.md)），`--split` 把三份盘切成互不包含对方字段的 JSON。三路推演各在独立上下文里写完，各自只翻自己那本知识库。第四个视角只比对共识、记录冲突，不改前三份原稿，也不给唱反调的年份圆话。
 
-**第三重：盘外现实对账与退场**（[04 号手册](./framework/04-anti-overfitting-harness.md)），用盲测时未给模型看过的真实记录回测，单独列出明确打脸的条目并修正权重。未来关键时间窗提前写死命中与打脸标准，到期先填事实再打分。通过校准的结论最后剥离全部命理术语，转写成财务、关系和工作协作的日常规则卡。
+**第三层 盘外对账与退场**（[04 号手册](./framework/04-anti-overfitting-harness.md)），拿盲测时没给模型看过的记录回测，打脸项单独列出来并修正权重。未来的时间窗先写死命中与打脸标准，到期先填事实再打分。通过校准的结论剥掉全部术语，落成财务、关系和工作协作的日常规则。
+
+## 先看一段真实输出
+
+```bash
+node dist/src/cli.js chart \
+  --date 1955-02-24 --time 19:15 --tz -08:00 \
+  --city "San Francisco" --gender male --confidence A \
+  --years 1976-2011 --split --out workspace/jobs-demo
+```
+
+```text
+参同 cantong · 三重交叉验证
+输入  1955-02-24 19:15 (-08:00) San Francisco 37.7749, -122.4194 男 A档
+闸门  八字 full · 星盘 full · 紫微 full
+八字  乙未 戊寅 丙辰 戊戌 · 日主 丙 · 强度 偏弱 · 气候 暖
+星盘  太阳 5°45' Pisces (第6宫) · 月亮 7°45' Aries (第7宫) · 上升 22°17' Virgo · 天顶 21°19' Gemini
+紫微  命宫 巳 · 身宫 丑 · 五行局 金四局 · 吉星 2 煞星 2
+冲突  3 项
+  [低] 八字与紫微「命宫」同落 巳，但计算公式不同
+  [高] 月柱历法分歧：八字节气月 戊寅 vs 紫微农历月 己卯
+  [中] 大运与大限换挡存在时间差（最大偏差 3 年）
+提示
+  True solar time 18:52 crosses a 时辰 boundary relative to civil time 19:15 (offset -23.32 min); verify the hour pillar.
+```
+
+这是乔布斯（Astro-Databank，Rodden AA）跑了 6 步之后的实际画面。有三处特别反直觉：
+
+- 紫微疾厄宫是「天机庙化禄 + 文昌 + 天魁」，按词典直读像健康顺遂；他在 2003 年确诊胰腺神经内分泌肿瘤，2011 年病逝，56 岁，正走在这个大限里。化禄落在疾厄宫，从来不等于长寿。
+- 命宫「廉贞陷、贪狼陷」，古籍常断成贪欢、漂泊；现实里的他穿黑套头衫、练禅修、把产品线砍到只剩几条。
+- 钟表时间 19:15 是戌时，旧金山真太阳时 18:52 却落在酉时，跨过时辰线。同一个出生时间，八字节气月是戊寅，紫微农历月是己卯，两边月柱本就不一致。这不是 bug，是历法口径不同，各记各的账。
+
+完整样板间在 [examples/steve-jobs-1955/](./examples/steve-jobs-1955/README.md)，打脸修正表也一并留在里面。历史名人不算真正的零泄露盲测，文档开头写得很清楚。
 
 ## 6 步上手
 
 ![参同 6 步通关路径](./assets/six-steps-zh.svg)
 
-首次使用按上面的顺序推进即可，每步附带 3 道现实核对题，完整操作说明见 [05-newbie-6-step-guide.md](./framework/05-newbie-6-step-guide.md)。仓库支持两种跑法：
+六步是：建档体检、背靠背盲断、盘内验真、三家参同、现实打脸、退场落地。每步做完停下来，回答 3 道现实核对题，别让 AI 一口气刷几千字。完整操作见 [05 号指南](./framework/05-newbie-6-step-guide.md)。
 
-### 用 AI Agent 跑（Claude Code / Antigravity / Codex / Cursor）
+### 让 Agent 带你走
 
 ```bash
 git clone https://github.com/AsterZephyr/cantong.git
@@ -43,11 +103,11 @@ npm install
 npm run build
 ```
 
-把 `skills/cantong/` 接入你的 Agent 技能目录，或直接让 Agent 读取 [SKILL.md](./skills/cantong/SKILL.md)，告诉它按 `cantong` 流程走 6 步拆解。Agent 会先确认出生时间精确度，调 CLI 把产物写进被 `.gitignore` 屏蔽的 `workspace/<profile>/`，并行拉起 3 个干净子 Agent 做背靠背盲断，每走完一步暂停核对。
+把 `skills/cantong/` 放进你的技能目录，或者让 Agent 直接读 [SKILL.md](./skills/cantong/SKILL.md)，说一句「按参同走 6 步」。它会先核对出生时间的可靠程度，调 CLI 把产物写进 `workspace/<profile>/`（已在 `.gitignore` 里），再拉起三个干净的子 Agent 背靠背盲断，每完成一步暂停等你核对。
 
-### 用网页端模型零代码跑（ChatGPT / Claude / Gemini）
+### 网页端零代码
 
-本地有 Node 时，先跑一次 CLI 导出三份隔离切片：
+本地有 Node 时，先跑一次 CLI，把三份隔离切片导出来：
 
 ```bash
 node dist/src/cli.js chart \
@@ -61,25 +121,29 @@ node dist/src/cli.js chart \
   --out workspace/my-profile
 ```
 
-然后打开 4 个独立的**临时对话或无痕对话（关闭账号记忆）**，按顺序复制 [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) 里的 4 段提示词执行。个人排盘与复盘文件请全部留在 `workspace/` 下，提交 PR 或对外分享前可跑 `npm run privacy-check` 确认没有误带入本地路径或私有文件。
+然后开 4 个独立的临时对话或无痕窗口，关掉账号记忆，按顺序粘贴 [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) 里的 4 段提示词。个人排盘和复盘文件全部留在 `workspace/` 下，对外分享前跑一次 `npm run privacy-check`。
 
-## 出生时间置信度自动降级
+### 也可以直接这样跟 AI 说
 
-拿模糊估算的时间硬排星盘十二宫，上升点偏差几度就会改写整套飞星。入口闸门按时间可靠度自动裁剪启用范围：
+> 按参同的 6 步带我做一次三盘互验。出生信息：1995-08-20 14:30，北京，女，时间来自出生证明，A 档。先调 CLI 出切片，再分三路盲断，每完成一步停下来等我核对。
+
+## 出生时间不确定也能用
+
+拿模糊的时间硬排十二宫，上升点差几度，整套结论就换了。入口会按时间的可靠程度自动收窄范围：
 
 | 档位 | 时间精确度 | 八字 | 西洋星盘 | 紫微斗数 |
 | :--- | :--- | :--- | :--- | :--- |
-| `Tier A` | 明确到 ±15 分钟内（如出生证明） | 完整四柱与大运流年 | 全盘开启，附 ±30 分钟换座扫描 | 完整十二宫与大限 |
-| `Tier B` | 仅知两小时时辰 | 完整四柱与大运流年 | 降级为无宫位模式（关闭飞星与小限） | 完整十二宫与大限 |
-| `Tier C` | 不知出生时辰（省略 `--time` 自动触发） | 仅前三柱 | 降级为无宫位模式 | 关闭 |
+| `Tier A` | 明确到 ±15 分钟内，如出生证明 | 完整四柱与大运流年 | 全盘开启，附 ±30 分钟换座扫描 | 完整十二宫与大限 |
+| `Tier B` | 只知道两小时时辰 | 完整四柱与大运流年 | 降级为无宫位模式，关闭飞星与小限 | 完整十二宫与大限 |
+| `Tier C` | 不知道出生时辰，省略 `--time` 自动触发 | 仅前三柱 | 降级为无宫位模式 | 关闭 |
 
-CLI 内置约 35 个中英文常用城市经纬度、真太阳时与跨时辰边界提醒，以及 **1986-1991 中国大陆夏令时** 官方窗口核查。
+CLI 内置近 40 个中英文常用城市的经纬度，会提示真太阳时偏移和跨时辰风险，也会核查 1986 至 1991 年中国大陆夏令时的官方窗口。
 
-## 星历精度与测试验证
+## 精度与测试
 
-底层只依赖三个 MIT 包：`tyme4ts`、`iztro`、`astronomy-engine`，不需要 Python 环境或 `pyswisseph` 的 C 源码编译，也没有 AGPL 许可传染问题。
+底层只依赖三个 MIT 包：`tyme4ts`、`iztro`、`astronomy-engine`。不需要 Python 环境，不用编译 `pyswisseph` 的 C 源码，也没有 AGPL 许可传染的问题。
 
-以 Astro-Databank 公证记录 **Steve Jobs（1955-02-24 19:15 -08:00，旧金山，Rodden AA）** 为基准，对照 Swiss Ephemeris 数值的结果如下：
+以乔布斯这份公证记录为基准，对照 Swiss Ephemeris 的实算误差：
 
 | 天体 / 轴点 | `cantong` 实算 | Swiss Ephemeris 基准 | 绝对误差 |
 | :--- | :--- | :--- | :--- |
@@ -88,36 +152,36 @@ CLI 内置约 35 个中英文常用城市经纬度、真太阳时与跨时辰边
 | 火星 / 木星（逆）/ 土星 | `29.090°` / `110.507°` / `231.163°` | `29.083°` / `110.500°` / `231.167°` | `≤ 0.007°` |
 | 上升点 ASC / 天顶 MC | `172.291°` / `81.315°` | `172.283°` / `81.317°` | `0.008°` / `0.002°` |
 
-运行全量测试（涵盖上述基准、J2000 太阳位置、2024 立春精确到秒换年柱、1986-1991 夏令时、全 24 小时 `timeIndex` 映射、硬冲突检测与切片零串味校验）：
-
 ```bash
-npm test            # 4 个套件 / 13 项测试全部通过
+npm test              # 13 项测试全部通过
 npm run privacy-check
 ```
 
-完整的 6 步示范见 [examples/steve-jobs-1955/](./examples/steve-jobs-1955/README.md)。文档开头已注明历史名人不能替代真正的未知样本盲测，并在回测表里保留了 3 条明确打脸修正项。
+测试覆盖这份基准、J2000 太阳位置、2024 立春换年柱、1986 至 1991 年夏令时、24 小时 `timeIndex` 映射，以及硬冲突检测与切片隔离。
 
 ## 仓库结构
 
 ```text
 cantong/
-├── assets/             # README 与文档使用的 SVG 架构图和流程图
-├── framework/          # 6 篇体系正文（边界、A->A+B、盘内、参同、盲测、6 步指南）
-├── knowledge/          # 10 份按需结构化知识库（原创 MIT + 1912 年前公版典籍口径）
-│   ├── bazi/           #   十神暗合空亡词典、子平格局与十干×十二月令调候表、神煞与 A+B 映射
-│   ├── astro/          #   行星尊贵与昼夜盘、双口径容许度规范、南北交 12 轴线 A+B 映射
-│   └── ziwei/          #   十四主星词典、十干四化流派分歧与格局破格条件、主干外围 A+B 映射
-├── skills/cantong/     # Agent Skill、三路隔离提示词、反巴纳姆审稿规则、4 套空白模板
-├── prompts/            # 网页端 4 段复制即用提示词包
-├── examples/           # 公证历史人物端到端样例（Steve Jobs，1955，零私人数据）
-├── src/                # TypeScript CLI、输入闸门、三体系引擎与硬冲突检测器
-├── tests/              # 精度基准与边界/隔离单元测试（node:test）
-├── scripts/            # 隐私自检脚本（privacy-check.sh）
-└── .github/            # 贡献指南、Discussions 分区建议与 Issue 模板
+├── assets/             # logo、中英文架构图与 6 步路径图（SVG）
+├── framework/          # 6 篇方法论正文，从边界声明到 6 步指南
+├── knowledge/          # 三体系按需知识库，每个体系 3 份
+│   ├── bazi/           #   十神、暗合、空亡、调候、神煞与 A+B 映射
+│   ├── astro/          #   尊贵与昼夜盘、容许度规范、南北交 12 轴线
+│   └── ziwei/          #   十四主星、四化流派、主干外围 A+B 映射
+├── skills/cantong/     # Agent Skill、三路盲断提示词、反巴纳姆规则、4 份模板
+├── prompts/            # 网页端 4 段提示词
+├── examples/           # 乔布斯端到端样板间，公开档案，无私人数据
+├── src/                # TypeScript 排盘 CLI、三体系引擎与冲突检测
+├── tests/              # 精度基准与边界测试（node:test）
+├── scripts/            # 隐私自检脚本
+└── .github/            # 贡献指南与 Issue 模板
 ```
 
-## 交流与免责声明
+## 交流与免责
 
-欢迎在 Issues 或 Discussions 分享脱敏后的盲测打脸复盘和流年冲突打卡（模板在 `.github/ISSUE_TEMPLATE/`，分区建议见 [DISCUSSIONS.md](./.github/DISCUSSIONS.md)）。分享前请去掉真实姓名和完整出生时间。
+欢迎在 Issues 或 Discussions 分享脱敏后的盲测复盘和流年冲突打卡，模板在 `.github/ISSUE_TEMPLATE/`，分区建议见 [DISCUSSIONS.md](./.github/DISCUSSIONS.md)。分享前请去掉真实姓名和完整出生时间。
 
-仓库代码、框架文档与知识库均按 **MIT 协议** 开源，传统典籍参考仅取自 1912 年前公共领域文献，不包含受限现代注疏或任何私人数据。所有推演结果仅作自我观察与决策复盘的参考假设，不能用于医疗诊断、极端投资决策，也不能替代专业心理与法律支持。
+命盘给的是结构假设，不是既定命运。三套体系说得一致，只说明三套规则恰好收束到同一方向，不构成科学证明；说得不一致，也不用圆回来，冲突本身就暴露了每套规则的盲区。若盘面里的「凶星」「化忌」「冲克」已经让你持续焦虑，先停下来，回到现实里的支持系统。这个仓库不用于医疗与心理诊断，也不替代专业意见。
+
+代码、文档与知识库均以 **MIT 协议** 开源，传统典籍参考只取 1912 年前进入公版的内容。
