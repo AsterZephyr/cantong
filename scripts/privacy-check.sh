@@ -19,6 +19,7 @@ if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
 fi
 
 # 2. Scan publishable files for hardcoded local home paths
+# (.git is a directory in a clone but a pointer file in a git worktree; exclude both.)
 SELF_REL="scripts/privacy-check.sh"
 MATCHES="$(grep -rnE '(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\)' \
   --exclude-dir=node_modules \
@@ -26,6 +27,7 @@ MATCHES="$(grep -rnE '(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\)
   --exclude-dir=workspace \
   --exclude-dir=my-audit \
   --exclude-dir=.git \
+  --exclude='.git' \
   --exclude='package-lock.json' \
   . 2>/dev/null | grep -v "^./${SELF_REL}:" || true)"
 

@@ -7,6 +7,7 @@
  */
 
 import { buildInputGate, parseCivil, resolveCity, summarizeInput } from './input-gate.js';
+import { resolveBirthDate } from './lunar-input.js';
 import { computeBazi } from './engines/bazi.js';
 import { computeAstro } from './engines/astro.js';
 import { computeZiwei } from './engines/ziwei.js';
@@ -22,7 +23,8 @@ import type {
 import { SCHEMA_VERSION } from './types.js';
 
 export * from './types.js';
-export { buildInputGate, computeTrueSolarTime, detectChinaDst, resolveCity, CITIES } from './input-gate.js';
+export { buildInputGate, computeTrueSolarTime, detectChinaDst, resolveCity, findCity, describeCity, CITIES } from './input-gate.js';
+export { lunarToSolar, resolveBirthDate } from './lunar-input.js';
 export { computeBazi, computeBaziFromInput } from './engines/bazi.js';
 export { computeAstro, computeAstroFromInput, computeAscendant, computeMidheaven, computePlacidusCusps, computeDispositors } from './engines/astro.js';
 export { computeZiwei, computeZiweiFromInput, hourToTimeIndex, timeIndexLabel } from './engines/ziwei.js';
@@ -39,9 +41,10 @@ const DISCLOSURE = [
  * Build the unified three-system chart for one birth input.
  * The caller owns input validation failure handling.
  */
-export function generateCantongChart(input: BirthInput): UnifiedCantongChart {
-  const gate = buildInputGate(input);
-  const inputSummary = summarizeInput(input, gate);
+export function generateCantongChart(rawInput: BirthInput): UnifiedCantongChart {
+  const { input } = resolveBirthDate(rawInput);
+  const gate = buildInputGate(rawInput);
+  const inputSummary = summarizeInput(rawInput, gate);
   const civil = parseCivil(input.date, input.time);
 
   const options = { inputSummary, inputGate: gate };

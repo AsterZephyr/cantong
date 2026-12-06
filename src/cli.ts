@@ -2,8 +2,9 @@
 /**
  * Cantong command line entry point.
  *
- * Two commands only: `chart` builds and optionally writes the three-system
- * report, `doctor` verifies the runtime and the three dependencies.
+ * `chart` builds and optionally writes the three-system report, `doctor`
+ * verifies the runtime and dependencies, and `skill` installs the agent skill
+ * into local AI tools (see skill-cli.ts and skill-manager.ts).
  */
 
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -11,7 +12,10 @@ import { createRequire } from 'node:module';
 import { join, resolve } from 'node:path';
 
 import { generateCantongChart, splitChartIntoSlices } from './index.js';
-import { parseTzOffsetMinutes, resolveCity } from './input-gate.js';
+import { PRIORITY_CITIES, type CityRecord } from './data/cities.js';
+import { CITIES, describeCity, findCity, parseTzOffsetMinutes, resolveCity } from './input-gate.js';
+import { lunarToSolar } from './lunar-input.js';
+import { runSkillCommand } from './skill-cli.js';
 import type { BirthInput, ConfidenceTier, Gender } from './types.js';
 
 const require = createRequire(import.meta.url);
@@ -19,17 +23,25 @@ const require = createRequire(import.meta.url);
 const USAGE = `cantong: BaZi x Western astrology x Ziwei cross-validation
 
 Usage
-  cantong chart --date YYYY-MM-DD [--time HH:MM] [--tz +08:00] (--city NAME | --lat N --lon N)
-                --gender male|female [--confidence A|B|C] [--years 2026-2030]
-                [--split] [--out DIR] [--json]
+  cantong chart --date YYYY-MM-DD [--lunar [--leap-month]] [--time HH:MM] [--tz +08:00]
+                (--city NAME | --lat N --lon N) --gender male|female
+                [--confidence A|B|C] [--years 2026-2030] [--split] [--out DIR] [--json]
+  cantong skill install|status|uninstall|path [--target agents|claude|cursor|codex|all]
+                [--dir PATH] [--link]
   cantong doctor
   cantong --help
 
 Chart options
-  --date        Gregorian birth date, required.
+  --date        Birth date, required. Gregorian unless --lunar is given.
+  --lunar       Read --date as a lunar (农历) date: YYYY-MM-DD is the lunar year,
+                lunar month number, and lunar day. It is converted to Gregorian.
+  --leap-month  With --lunar, the month is the leap month (闰月) of that year.
   --time        Civil clock time, HH:MM. Omitting it forces confidence tier C.
   --tz          Fixed UTC offset, defaults to +08:00.
-  --city        City name from the built-in table, English or Chinese.
+  --city        City name, English, pinyin, or Chinese. Covers every mainland
+                China prefecture-level division plus Taiwan, Hong Kong, Macau,
+                and major world cities. Suffixes (市, 自治州, 地区, 盟) and a
+                province prefix are optional: 绵阳, 绵阳市, 四川省绵阳市.
   --lat, --lon  Explicit coordinates; used when --city is absent.
   --gender      male or female, required.
   --confidence  A, B, or C. Defaults to A when a time is given, otherwise C.
@@ -37,6 +49,16 @@ Chart options
   --split       Also write per-system slices under DIR/slices.
   --out         Directory for 01-chart.json and optional slices.
   --json        Print the full JSON instead of the terminal summary.
+
+Skill commands
+  install       Copy the agent skill (with its knowledge base) into a local AI
+                tool. Default target: agents (~/.agents/skills/cantong).
+  status        Show where the skill is installed, its mode and version.
+  uninstall     Remove an installed copy or link after verifying it is cantong.
+  path          Print the package root, SKILL.md, and knowledge directory.
+  --target      agents, claude, cursor, codex, or all.
+  --dir         Explicit skills directory; the skill goes to DIR/cantong.
+  --link        Symlink instead of copy, for people working in a local clone.
 
 Privacy
   Cantong stores nothing. Provide public benchmark data only.
@@ -47,7 +69,7 @@ interface ParsedArgs {
   flags: Record<string, string | true>;
 }
 
-const BOOLEAN_FLAGS = new Set(['split', 'json', 'help', 'version']);
+const BOOLEAN_FLAGS = new Set(['split', 'json', 'help', 'version', 'lunar', 'leap-month']);
 
 function parseArgs(argv: string[]): ParsedArgs {
   const [command = '--help', ...rest] = argv;
@@ -107,6 +129,12 @@ function buildInput(flags: Record<string, string | true>): BirthInput {
   }
   const gender: Gender = genderRaw;
 
+  const lunar = flags.lunar === true;
+  const leapMonth = flags['leap-month'] === true;
+  if (leapMonth && !lunar) {
+    throw new Error('--leap-month only works together with --lunar');
+  }
+
   const time = stringFlag(flags, 'time');
   const tz = stringFlag(flags, 'tz') ?? '+08:00';
   parseTzOffsetMinutes(tz);
@@ -126,11 +154,8 @@ function buildInput(flags: Record<string, string | true>): BirthInput {
   const lonFlag = stringFlag(flags, 'lon');
 
   if (cityFlag !== undefined) {
-    const record = resolveCity(cityFlag);
-    if (record === null) {
-      throw new Error(`Unknown city "${cityFlag}". Pass --lat and --lon instead.`);
-    }
-    city = record.en;
+    const record = resolveCityFlag(cityFlag);
+    city = cityLabel(record);
     lat = latFlag === undefined ? record.lat : Number(latFlag);
     lon = lonFlag === undefined ? record.lon : Number(lonFlag);
   } else {
@@ -152,7 +177,38 @@ function buildInput(flags: Record<string, string | true>): BirthInput {
   const yearsFlag = stringFlag(flags, 'years');
   const years = yearsFlag === undefined ? undefined : parseYears(yearsFlag);
 
-  return { date, time, tz, lat, lon, city, gender, confidence, years };
+  return {
+    date,
+    ...(lunar ? { lunar: true } : {}),
+    ...(leapMonth ? { leapMonth: true } : {}),
+    time,
+    tz,
+    lat,
+    lon,
+    city,
+    gender,
+    confidence,
+    years,
+  };
+}
+
+/** The original cities keep their English label; newer China entries add the Chinese name. */
+function cityLabel(record: CityRecord): string {
+  return PRIORITY_CITIES.has(record) ? record.en : `${record.en} (${describeCity(record)})`;
+}
+
+function resolveCityFlag(name: string): CityRecord {
+  const result = findCity(name);
+  if (result.status === 'found') return result.city;
+  if (result.status === 'ambiguous') {
+    const options = result.candidates.map(describeCity).join(', ');
+    const example = describeCity(result.candidates[0]);
+    throw new Error(`City "${name}" matches more than one place (${options}). Add the province, for example "${example}".`);
+  }
+  throw new Error(
+    `Unknown city "${name}". Use a prefecture-level city name such as 绵阳 or 四川省绵阳市, ` +
+      'or pass --lat and --lon instead.',
+  );
 }
 
 function degreeText(lon: number): string {
@@ -188,6 +244,13 @@ function renderSummary(chart: ReturnType<typeof generateCantongChart>): string {
     `输入  ${input.date} ${input.time ?? '(无时间)'} (${input.tz}) ${input.city ?? '自定义坐标'} ` +
       `${input.lat}, ${input.lon} ${input.gender === 'male' ? '男' : '女'} ${gate.confidence}档`,
   );
+  const lunar = input.lunarSource;
+  if (lunar !== undefined) {
+    const typed = `${lunar.year}-${String(lunar.month).padStart(2, '0')}-${String(lunar.day).padStart(2, '0')}`;
+    lines.push(
+      `农历  输入 ${typed}${lunar.leapMonth ? ' 闰月' : ''} = ${lunar.label} -> 公历 ${lunar.solarDate}`,
+    );
+  }
   lines.push(
     `闸门  八字 ${gate.modules.bazi} · 星盘 ${gate.modules.astro} · 紫微 ${gate.modules.ziwei}`,
   );
@@ -309,9 +372,23 @@ function runDoctor(): number {
 
   const city = resolveCity('北京');
   lines.push(`city lookup 北京 -> ${city === null ? 'FAIL' : `${city.en} ${city.lat}, ${city.lon} ok`}`);
+  const prefecture = resolveCity('四川省绵阳市');
+  lines.push(
+    `city lookup 四川省绵阳市 -> ${prefecture === null ? 'FAIL' : `${prefecture.en} ${prefecture.lat}, ${prefecture.lon} ok`} ` +
+      `(${CITIES.length} cities)`,
+  );
+
+  let lunarOk = false;
+  try {
+    const lunar = lunarToSolar('2023-02-01', true);
+    lunarOk = lunar.solarDate === '2023-03-22';
+    lines.push(`lunar 2023 闰二月初一 -> ${lunar.solarDate} ${lunarOk ? 'ok' : 'FAIL'}`);
+  } catch (error) {
+    lines.push(`lunar conversion FAIL: ${(error as Error).message}`);
+  }
 
   process.stdout.write(`${lines.join('\n')}\n`);
-  return nodeOk && city !== null ? 0 : 1;
+  return nodeOk && city !== null && prefecture !== null && lunarOk ? 0 : 1;
 }
 
 function main(argv: string[]): number {
@@ -322,6 +399,10 @@ function main(argv: string[]): number {
 
   if (argv[0] === 'doctor') {
     return runDoctor();
+  }
+
+  if (argv[0] === 'skill') {
+    return runSkillCommand(argv.slice(1));
   }
 
   if (argv[0] !== 'chart') {

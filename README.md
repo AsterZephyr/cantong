@@ -13,10 +13,52 @@
 
 **中文** | [English](./README.en.md)
 
-[6 步上手指南](./framework/05-newbie-6-step-guide.md) · [边界与方法论](./framework/00-epistemic-boundary.md) · [三体系知识库](./knowledge/README.md) · [乔布斯样板间](./examples/steve-jobs-1955/README.md) · [网页端提示词包](./prompts/web-zero-code-pack.md)
+[30 秒开始](#30-秒直接开始不懂代码不懂命理也能用) · [6 步上手指南](./framework/05-newbie-6-step-guide.md) · [边界与方法论](./framework/00-epistemic-boundary.md) · [三体系知识库](./knowledge/README.md) · [乔布斯样板间](./examples/steve-jobs-1955/README.md) · [零代码聊天引导](./prompts/chat-guide-zero-code.md)
 </div>
 
 ---
+
+## 30 秒直接开始（不懂代码、不懂命理也能用）
+
+**方式一（推荐）：一行命令装进你常用的 AI 工具**
+
+电脑上装有 Node.js 20 或更新版本就行，不用克隆仓库，也不用手动复制文件夹：
+
+```bash
+npx github:AsterZephyr/cantong skill install
+```
+
+默认装到 `~/.agents/skills/cantong`，知识库一起打包进去。用 Claude Code、Cursor 或 Codex 的，在后面加 `--target claude`、`--target cursor`、`--target codex`，或者 `--target all` 一次装齐；`skill status` 查看装在哪，`skill uninstall` 卸载。发布到 npm 之后，`npx cantong skill install` 同样可用。也可以用通用技能管理器 `npx skills add AsterZephyr/cantong`，这种方式只装技能文件，知识库由 AI 首次使用时自动定位。
+
+装好后打开你的 AI，说一句：
+
+> 用参同帮我看看。先拿我过去的大事印证，全程说人话，需要跑的命令你自己在后台跑。
+
+**方式二：拉下仓库，用 AI 或 IDE 直接打开**
+
+```bash
+git clone https://github.com/AsterZephyr/cantong.git
+```
+
+用 Claude Code、Cursor、Trae、Antigravity、Codex、Windsurf 等任意一个打开这个文件夹，直接发：
+
+> 按这个仓库的指引，一步步带我算一下，先拿我的过去大事印证，全程说人话，需要跑的命令你自己在后台跑。
+
+根目录的 [AGENTS.md](./AGENTS.md) 和 [CLAUDE.md](./CLAUDE.md) 会让 AI 自动接管：装依赖、排盘、分三路盲断都在后台完成，你只需要回答几个家常问题。
+
+**方式三：只有手机上的豆包、DeepSeek、Kimi 或 ChatGPT**
+
+把 [零代码聊天引导提示词](./prompts/chat-guide-zero-code.md) 整段复制进一个新对话就能开始，不碰命令行，也不用处理 JSON。聊天窗口跑不了排盘程序，节气和真太阳时可能有误差，提示词会让 AI 先把这一点说清楚。
+
+**AI 会怎么带你走**
+
+1. 问你生日是阳历还是农历、出生时间大概有多准、在哪个城市出生。每次只问一两句，不让你填参数。
+2. 在后台排盘，让八字、星盘、紫微三路各看各的，谁也看不到另外两家，也看不到你的任何经历。
+3. 先猜你过去的 3 到 5 个转折年份让你打分，再请你补几件真实的大事逐条对账，对不上的如实记下。
+4. 对完过去，从 6 个常见话题里挑一个聊：工作与转行、搞钱与防坑、感情与关系、精力与拖延、未来 2 到 3 年节奏、全面体检。
+5. 最后只留几条不带算命词的日常小规矩，和几个以后能回头打分的时间点。
+
+下面是方法论和技术细节，想深究再往下看。
 
 ## 为什么会有这个仓库
 
@@ -94,16 +136,17 @@ node dist/src/cli.js chart \
 
 六步是：建档体检、背靠背盲断、盘内验真、三家参同、现实打脸、退场落地。每步做完停下来，回答 3 道现实核对题，别让 AI 一口气刷几千字。完整操作见 [05 号指南](./framework/05-newbie-6-step-guide.md)。
 
+对话版的 [SKILL.md](./skills/cantong/SKILL.md) 把这 6 步折成 5 轮聊天：建档、后台排盘与盲断、过去大事印证、话题菜单、白话落地。方法论不变，只是先拿过去对答案，再谈现在和未来。
+
 ### 让 Agent 带你走
 
 ```bash
 git clone https://github.com/AsterZephyr/cantong.git
 cd cantong
-npm install
-npm run build
+npm install          # prepare 脚本会自动构建 dist/
 ```
 
-把 `skills/cantong/` 放进你的技能目录，或者让 Agent 直接读 [SKILL.md](./skills/cantong/SKILL.md)，说一句「按参同走 6 步」。它会先核对出生时间的可靠程度，调 CLI 把产物写进 `workspace/<profile>/`（已在 `.gitignore` 里），再拉起三个干净的子 Agent 背靠背盲断，每完成一步暂停等你核对。
+在仓库里打开任意 AI 工具，[AGENTS.md](./AGENTS.md) 会让它自动加载 [SKILL.md](./skills/cantong/SKILL.md)；不在仓库里时，用上面的 `npx github:AsterZephyr/cantong skill install` 把技能装进工具的技能目录。Agent 会先核对出生时间的可靠程度，调 CLI 把产物写进 `workspace/<profile>/`（已在 `.gitignore` 里），再拉起三个干净的子 Agent 背靠背盲断，每完成一步暂停等你核对。
 
 ### 网页端零代码
 
@@ -121,11 +164,15 @@ node dist/src/cli.js chart \
   --out workspace/my-profile
 ```
 
-然后开 4 个独立的临时对话或无痕窗口，关掉账号记忆，按顺序粘贴 [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) 里的 4 段提示词。个人排盘和复盘文件全部留在 `workspace/` 下，对外分享前跑一次 `npm run privacy-check`。
+农历生日把 `--date` 换成农历日期并加 `--lunar`，闰月再加 `--leap-month`，例如 `--date 1995-07-25 --lunar` 会按农历乙亥年七月廿五换算成公历 1995-08-20 再排盘。
+
+然后开 4 个独立的临时对话或无痕窗口，关掉账号记忆，按顺序粘贴 [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) 里的 4 段提示词。个人排盘和复盘文件全部留在 `workspace/` 下，对外分享前跑一次 `npm run privacy-check`。完全不想碰命令行的话，用 [chat-guide-zero-code.md](./prompts/chat-guide-zero-code.md)。
 
 ### 也可以直接这样跟 AI 说
 
 > 按参同的 6 步带我做一次三盘互验。出生信息：1995-08-20 14:30，北京，女，时间来自出生证明，A 档。先调 CLI 出切片，再分三路盲断，每完成一步停下来等我核对。
+
+不熟悉这些说法也没关系，只说「用参同帮我看看，先拿我过去的大事印证，全程说人话」就够了，AI 会一句句问你。
 
 ## 出生时间不确定也能用
 
@@ -137,7 +184,7 @@ node dist/src/cli.js chart \
 | `Tier B` | 只知道两小时时辰 | 完整四柱与大运流年 | 降级为无宫位模式，关闭飞星与小限 | 完整十二宫与大限 |
 | `Tier C` | 不知道出生时辰，省略 `--time` 自动触发 | 仅前三柱 | 降级为无宫位模式 | 关闭 |
 
-CLI 内置近 40 个中英文常用城市的经纬度，会提示真太阳时偏移和跨时辰风险，也会核查 1986 至 1991 年中国大陆夏令时的官方窗口。
+CLI 内置全国 333 个地级行政区与 4 个直辖市的经纬度（含自治州、地区、盟），外加港澳台主要城市和常用海外城市，共 330 多个中国地点。「绵阳」「绵阳市」「四川绵阳」「四川省绵阳市」「大理白族自治州」都能认，拼音不分大小写，同名城市（比如福州和抚州的拼音都是 fuzhou）会请你补上省份，不瞎猜。农历生日用 `--lunar`，闰月加 `--leap-month`，由 `tyme4ts` 历表换算成公历，不存在的闰月或日期会直接报错。CLI 还会提示真太阳时偏移和跨时辰风险，并核查 1986 至 1991 年中国大陆夏令时的官方窗口。
 
 ## 精度与测试
 
@@ -153,26 +200,28 @@ CLI 内置近 40 个中英文常用城市的经纬度，会提示真太阳时偏
 | 上升点 ASC / 天顶 MC | `172.291°` / `81.315°` | `172.283°` / `81.317°` | `0.008°` / `0.002°` |
 
 ```bash
-npm test              # 13 项测试全部通过
+npm test              # 31 项测试全部通过
 npm run privacy-check
 ```
 
-测试覆盖这份基准、J2000 太阳位置、2024 立春换年柱、1986 至 1991 年夏令时、24 小时 `timeIndex` 映射，以及硬冲突检测与切片隔离。
+测试覆盖这份基准、J2000 太阳位置、2024 立春换年柱、1986 至 1991 年夏令时、24 小时 `timeIndex` 映射、硬冲突检测与切片隔离，以及地级市解析、农历与闰月换算、技能安装与卸载的安全检查。
 
 ## 仓库结构
 
 ```text
 cantong/
+├── AGENTS.md           # 任何 AI 工具打开仓库时的自动接管说明
+├── CLAUDE.md           # Claude Code 入口，引用 AGENTS.md
 ├── assets/             # logo、中英文架构图与 6 步路径图（SVG）
 ├── framework/          # 6 篇方法论正文，从边界声明到 6 步指南
 ├── knowledge/          # 三体系按需知识库，每个体系 3 份
 │   ├── bazi/           #   十神、暗合、空亡、调候、神煞与 A+B 映射
 │   ├── astro/          #   尊贵与昼夜盘、容许度规范、南北交 12 轴线
 │   └── ziwei/          #   十四主星、四化流派、主干外围 A+B 映射
-├── skills/cantong/     # Agent Skill、三路盲断提示词、反巴纳姆规则、4 份模板
-├── prompts/            # 网页端 4 段提示词
+├── skills/cantong/     # 对话版 Agent Skill、三路盲断提示词、反巴纳姆规则、4 份模板
+├── prompts/            # 零代码聊天引导，以及网页端 4 窗口提示词
 ├── examples/           # 乔布斯端到端样板间，公开档案，无私人数据
-├── src/                # TypeScript 排盘 CLI、三体系引擎与冲突检测
+├── src/                # TypeScript 排盘 CLI、三体系引擎、冲突检测、城市表、农历换算、技能安装器
 ├── tests/              # 精度基准与边界测试（node:test）
 ├── scripts/            # 隐私自检脚本
 └── .github/            # 贡献指南与 Issue 模板

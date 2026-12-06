@@ -13,10 +13,48 @@ The chart math belongs to code. The blind reads belong to isolated windows. The 
 
 [中文](./README.md) | **English**
 
-[6-Step Guide (ZH)](./framework/05-newbie-6-step-guide.md) · [Boundaries and method](./framework/00-epistemic-boundary.md) · [Knowledge base (ZH)](./knowledge/README.md) · [Steve Jobs walkthrough](./examples/steve-jobs-1955/README.md)
+[Start in 30 seconds](#start-in-30-seconds-no-code-or-metaphysics-background-needed) · [6-Step Guide (ZH)](./framework/05-newbie-6-step-guide.md) · [Boundaries and method](./framework/00-epistemic-boundary.md) · [Knowledge base (ZH)](./knowledge/README.md) · [Steve Jobs walkthrough](./examples/steve-jobs-1955/README.md) · [Zero-code chat guide (ZH)](./prompts/chat-guide-zero-code.md)
 </div>
 
 ---
+
+## Start in 30 seconds (no code or metaphysics background needed)
+
+**Option 1 (recommended): install the skill into the AI tool you already use**
+
+All you need is Node.js 20 or newer. No clone, no copying folders by hand:
+
+```bash
+npx github:AsterZephyr/cantong skill install
+```
+
+This installs into `~/.agents/skills/cantong` with the knowledge base bundled inside. For Claude Code, Cursor, or Codex add `--target claude`, `--target cursor`, or `--target codex`, or use `--target all`. `skill status` shows where it is installed and `skill uninstall` removes it. Once the package is on npm, `npx cantong skill install` works the same way. The generic skills manager also works: `npx skills add AsterZephyr/cantong` installs the skill files only, and the AI locates the knowledge base on first use.
+
+Then open your AI tool and say:
+
+> Use Cantong to read my chart. Check it against my past first, keep it in plain language, and run any commands yourself in the background.
+
+**Option 2: clone the repository and open it in any AI tool or IDE**
+
+```bash
+git clone https://github.com/AsterZephyr/cantong.git
+```
+
+Open the folder in Claude Code, Cursor, Trae, Antigravity, Codex, Windsurf, or similar, and send the same sentence. [AGENTS.md](./AGENTS.md) and [CLAUDE.md](./CLAUDE.md) at the root tell the AI to take over: installing dependencies, computing the chart, and running the three blind reads all happen in the background, and you only answer a few everyday questions.
+
+**Option 3: only a chat app on your phone (Doubao, DeepSeek, Kimi, ChatGPT)**
+
+Paste the whole [zero-code chat guide](./prompts/chat-guide-zero-code.md) (written in Chinese) into a new conversation. No command line and no JSON. A chat window cannot run the chart engine, so solar terms and true solar time may be off, and the prompt makes the AI say so up front.
+
+**How the AI walks you through it**
+
+1. It asks whether your birthday is solar or lunar, roughly how precise the birth time is, and which city you were born in. One or two questions at a time, no parameters to fill in.
+2. It computes the chart in the background and runs BaZi, astrology, and Ziwei as three separate blind reads. None of them sees the other two or anything about your life.
+3. It first guesses 3 to 5 turning-point years from your past and asks you to score them, then asks for a few real milestones with years and checks them one by one. Misses are recorded as misses.
+4. Only after the past has been checked does it move to the present, with a six-item topic menu: work and career change, money and avoiding traps, relationships, energy and procrastination, the next two to three years, or a full review.
+5. It ends with a few everyday rules free of fortune-telling vocabulary and two or three future dates you can come back and score.
+
+The method and technical details follow below.
 
 ## Why this exists
 
@@ -96,16 +134,17 @@ The full walkthrough lives in [examples/steve-jobs-1955/](./examples/steve-jobs-
 
 The six steps are: intake, back-to-back blind reads, in-chart verification, cross-system synthesis, reality audit, and exit. Each one ends with three reality checks before the next begins. Full instructions live in [guide 05](./framework/05-newbie-6-step-guide.md).
 
+The conversational [SKILL.md](./skills/cantong/SKILL.md) folds these six steps into five rounds of conversation: intake, background chart and blind reads, past-event verification, topic menu, and a plain-language exit. The method is unchanged; the past is simply checked before anything is said about the present or future.
+
 ### Let an agent drive
 
 ```bash
 git clone https://github.com/AsterZephyr/cantong.git
 cd cantong
-npm install
-npm run build
+npm install          # the prepare script builds dist/
 ```
 
-Drop `skills/cantong/` into your skills directory, or point the agent at [SKILL.md](./skills/cantong/SKILL.md) and ask it to "run the six Cantong steps". It checks how reliable the birth time is, calls the CLI, writes output into `workspace/<profile>/` (already gitignored), spawns three clean sub-agents for the back-to-back reads, and pauses after every step for your check.
+Inside the repository, [AGENTS.md](./AGENTS.md) makes any AI tool load [SKILL.md](./skills/cantong/SKILL.md) automatically. Outside it, `npx github:AsterZephyr/cantong skill install` puts the skill into your tool's skills folder. The agent checks how reliable the birth time is, calls the CLI, writes output into `workspace/<profile>/` (already gitignored), spawns three clean sub-agents for the back-to-back reads, and pauses after every step for your check.
 
 ### Zero code, browser models
 
@@ -123,11 +162,15 @@ node dist/src/cli.js chart \
   --out workspace/my-profile
 ```
 
-Then open four separate temporary or incognito windows with account memory off, and paste the four prompts from [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) in order. Keep every personal chart and audit note under `workspace/`, and run `npm run privacy-check` before sharing anything publicly.
+For a lunar birthday, pass the lunar date with `--lunar`, and add `--leap-month` for a leap month. For example, `--date 1995-07-25 --lunar` is converted from lunar Yihai year, month 7, day 25 to Gregorian 1995-08-20 before the chart is computed.
+
+Then open four separate temporary or incognito windows with account memory off, and paste the four prompts from [web-zero-code-pack.md](./prompts/web-zero-code-pack.md) in order. Keep every personal chart and audit note under `workspace/`, and run `npm run privacy-check` before sharing anything publicly. If you would rather not touch a command line at all, use [chat-guide-zero-code.md](./prompts/chat-guide-zero-code.md).
 
 ### Or just say this to the model
 
 > Walk me through the six Cantong steps. Birth data: 1995-08-20 14:30, Beijing, female, time taken from a birth certificate, tier A. Call the CLI first to export the slices, then run three blind reads, and stop after each step for me to check.
+
+If none of that vocabulary means anything to you, "Use Cantong to read my chart, check it against my past first, and keep it in plain language" is enough. The AI will ask the rest one question at a time.
 
 ## When the birth time is uncertain
 
@@ -139,7 +182,7 @@ Forcing twelve houses onto a guessed time rewrites the whole reading, because a 
 | `Tier B` | Only a two-hour period is known | Full four pillars, luck cycles, annual years | House-free mode, house fly-stars and annual profections disabled | Full twelve palaces and decade cycles |
 | `Tier C` | No birth time, triggered by omitting `--time` | First three pillars only | House-free mode | Disabled |
 
-The CLI ships coordinates for close to 40 common cities in English and Chinese, warns about true solar time offsets and hour-boundary crossings, and checks the official 1986 to 1991 mainland China daylight saving windows.
+The CLI ships coordinates for all 333 prefecture-level divisions of mainland China plus the 4 municipalities (autonomous prefectures, prefectures, and leagues included), the main cities of Taiwan, Hong Kong, and Macau, and common cities worldwide: more than 330 places in China. "绵阳", "绵阳市", "四川绵阳", "四川省绵阳市", and "大理白族自治州" all resolve, pinyin is case-insensitive, and a name shared by two cities (such as "fuzhou") asks for the province instead of guessing. Lunar birthdays use `--lunar` and `--leap-month`, converted to Gregorian with the `tyme4ts` calendar tables; a leap month that does not exist or a day past the end of the month is rejected with a clear error. The CLI also warns about true solar time offsets and hour-boundary crossings, and checks the official 1986 to 1991 mainland China daylight saving windows.
 
 ## Accuracy and tests
 
@@ -155,26 +198,28 @@ Against the Jobs record, checked with Swiss Ephemeris:
 | Ascendant / Midheaven | `172.291°` / `81.315°` | `172.283°` / `81.317°` | `0.008°` / `0.002°` |
 
 ```bash
-npm test              # 13 tests, all passing
+npm test              # 31 tests, all passing
 npm run privacy-check
 ```
 
-The suite covers this benchmark, the J2000 Sun position, the 2024 LiChun year-pillar switch, the 1986 to 1991 daylight saving windows, all 24 hourly `timeIndex` mappings, and hard-conflict detection with slice isolation.
+The suite covers this benchmark, the J2000 Sun position, the 2024 LiChun year-pillar switch, the 1986 to 1991 daylight saving windows, all 24 hourly `timeIndex` mappings, hard-conflict detection with slice isolation, prefecture city lookup, lunar and leap-month conversion, and the safety checks in the skill installer.
 
 ## Repository layout
 
 ```text
 cantong/
+├── AGENTS.md           # Takeover instructions for any AI tool that opens the repository
+├── CLAUDE.md           # Claude Code entry point, imports AGENTS.md
 ├── assets/             # Logo, Chinese and English architecture diagrams, six-step path (SVG)
 ├── framework/          # Six method documents, from the boundary statement to the six-step guide
 ├── knowledge/          # On-demand library, three documents per system
 │   ├── bazi/           #   Ten gods, hidden combines, voids, climate tables, shensha, A+B mapping
 │   ├── astro/          #   Dignities and Sect, orb standards, twelve nodal-axis A+B mappings
 │   └── ziwei/          #   Fourteen major stars, transformation schools, core/outer A+B mapping
-├── skills/cantong/     # Agent skill, three blind-read prompts, anti-Barnum rubric, four templates
-├── prompts/            # Four copy-paste prompts for browser models
+├── skills/cantong/     # Conversational agent skill, three blind-read prompts, anti-Barnum rubric, four templates
+├── prompts/            # Zero-code chat guide, plus four copy-paste prompts for browser models
 ├── examples/           # End-to-end Jobs walkthrough from public records, no private data
-├── src/                # TypeScript chart CLI, three engines, conflict detector
+├── src/                # TypeScript chart CLI, three engines, conflict detector, city table, lunar input, skill installer
 ├── tests/              # Accuracy benchmarks and boundary tests (node:test)
 ├── scripts/            # Privacy self-check script
 └── .github/            # Contribution guide and issue templates

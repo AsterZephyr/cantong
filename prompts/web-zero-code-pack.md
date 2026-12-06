@@ -2,6 +2,8 @@
 
 即使你没有安装 Claude Code、Antigravity 或 Cursor，只需要在 ChatGPT、Claude 或 Gemini 网页版里按下面四步复制粘贴，一样能跑通完整的《参同》背靠背盲测与交叉验证。
 
+> 只有手机、不想碰命令行和 JSON？改用 [零代码聊天引导提示词](./chat-guide-zero-code.md)：一段话粘进豆包、DeepSeek、Kimi 或 ChatGPT，AI 会一步步问你，先拿过去的大事对答案。本页是更严格的四窗口版本。
+
 ## 使用前必须做的防泄露设置
 
 1. **必须打开临时对话 / 无痕对话，并关闭账号记忆（Memory）**，防止模型读取你平时聊过的职业、收入和情感经历。

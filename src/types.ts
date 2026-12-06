@@ -19,8 +19,15 @@ export interface ModuleGating {
 }
 
 export interface BirthInput {
-  /** Gregorian civil date, YYYY-MM-DD. */
+  /**
+   * Birth date, YYYY-MM-DD. Gregorian unless `lunar` is true, in which case the
+   * month and day are the lunar month number and lunar day.
+   */
   date: string;
+  /** Treat `date` as a lunar (农历) date and convert it to Gregorian. */
+  lunar?: boolean;
+  /** With `lunar`, mark the repeated leap month (闰月). */
+  leapMonth?: boolean;
   /** 24h civil clock time, HH:MM. Omitted means the hour is unknown. */
   time?: string;
   /** Fixed UTC offset such as "+08:00" or "-08:00". */
@@ -34,8 +41,24 @@ export interface BirthInput {
   years?: [number, number];
 }
 
+/** Where a converted lunar birth date came from. Present only for lunar input. */
+export interface LunarSource {
+  year: number;
+  /** Plain lunar month number, 1 to 12. */
+  month: number;
+  day: number;
+  leapMonth: boolean;
+  /** Chinese lunar label such as "农历乙亥年七月廿五". */
+  label: string;
+  /** The Gregorian date the lunar date was converted to, YYYY-MM-DD. */
+  solarDate: string;
+}
+
 export interface InputSummary {
+  /** Gregorian date used by every engine. */
   date: string;
+  /** Present only when the input was a lunar date. */
+  lunarSource?: LunarSource;
   time: string | null;
   tz: string;
   city: string | null;

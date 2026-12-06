@@ -25,6 +25,10 @@
     "skills",
     "prompts",
     "examples",
+    "knowledge",
+    "assets",
+    "AGENTS.md",
+    "CLAUDE.md",
     "README.md",
     "README.en.md",
     "LICENSE"
@@ -34,6 +38,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
     "dev": "tsx src/cli.ts",
     "test": "npm run build && node --test dist/tests/*.test.js",
     "privacy-check": "bash scripts/privacy-check.sh"
